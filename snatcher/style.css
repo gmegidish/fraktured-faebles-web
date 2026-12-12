@@ -42,8 +42,15 @@ canvas {
 	image-rendering: pixelated;
 }
 
+/* Title and credits fill the window and cover the rest of the page. */
 canvas.still {
+	position: fixed;
+	inset: 0;
+	z-index: 1;
+	height: 100%;
+	background: #000;
 	object-fit: contain;
+	object-position: center;
 }
 
 /* One area under the picture: it shows either the story or the commands. */
@@ -107,11 +114,6 @@ canvas.still {
 	min-height: 0;
 	max-width: 40ch;
 	overflow-y: auto;
-}
-
-#text.credits {
-	max-width: none;
-	text-align: center;
 }
 
 #text span {

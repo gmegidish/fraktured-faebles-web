@@ -6,6 +6,14 @@
 
 	const CHARACTERS_PER_TICK = 2;
 	const TICK_MS = 25;
+	const OPENING_MS = 5000;
+	/** The original's title and credit screens, repeated until a key is pressed. */
+	const OPENING = [
+		['pressReturn', 'Fraktured Faebles. Press Return.'],
+		['credits', 'Credits: we had nothing better to do'],
+		['programmer', 'Programmed by Dale Johnson'],
+		['artist', 'Graphics by Rick Incrocci'],
+	];
 	const DELAY_UNIT_MS = 4.5;
 	const REST = { 10: 0x28, 8: 0x28, 3: 0x28, 6: 0xfa, 4: 0x96, 9: 0xc8, 12: 0xfa, 11: 0xc8, 45: 0xc8, 30: 0xb4 };
 	const IDLE_RESTS = [0xb4, 0x3c, 0x80];
@@ -27,6 +35,7 @@
 	let shownPicture = null;
 	let animationTimer = 0;
 	let typingTimer = 0;
+	let openingTimer = 0; // 0 once the game has begun
 	let pages = []; // story still to read; the first one is on screen
 	let afterStory = null;
 	let audio = null;
@@ -269,6 +278,14 @@
 	}
 
 	document.addEventListener('keydown', (event) => {
+		if (openingTimer !== 0) {
+			const isBrowserShortcut = event.metaKey || event.ctrlKey || event.altKey || /^F\d/.test(event.key);
+			if (!isBrowserShortcut && !event.repeat) {
+				event.preventDefault();
+				begin();
+			}
+			return;
+		}
 		const isReading = commands.hidden;
 		const menuKeys = {
 			ArrowDown: () => moveFocus(1),
@@ -326,17 +343,26 @@
 
 	// ---- Opening ----
 
-	// The font decides how much text fits on a page.
-	document.fonts.load('24px Fraktured').then(() => {
-		showStill('title', 'Fraktured Faebles, a hi-rez adventure');
-		textLine.classList.add('credits');
-		const [credits, prologue] = game.output.split(/(?=AN EVIL WITCH)/);
-		tell('', credits.replace(/^ +/gm, ''), () => {
-			textLine.classList.remove('credits');
-			tell('', prologue, () => {
-				tell('', game.type(''));
-				showRoom();
-			});
-		});
+	function showOpening(index) {
+		showStill(...OPENING[index]);
+		openingTimer = setTimeout(showOpening, OPENING_MS, (index + 1) % OPENING.length);
+	}
+
+	function begin() {
+		clearTimeout(openingTimer);
+		openingTimer = 0;
+		const prologue = game.output.slice(game.output.indexOf('AN EVIL WITCH')); // the pictures gave the credits
+		const arrival = game.type('');
+		showRoom();
+		tell('', prologue, () => tell('', arrival));
+	}
+
+	canvas.addEventListener('click', () => {
+		if (openingTimer !== 0) {
+			begin();
+		}
 	});
+
+	// The font decides how much text fits on a page.
+	document.fonts.load('24px Fraktured').then(() => showOpening(0));
 })();
