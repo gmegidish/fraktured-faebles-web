@@ -1,0 +1,225 @@
+:root {
+	color-scheme: dark;
+	--page: #07090d;
+	--line: #2d4a63;
+	--ink: #fff;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--page);
+	color: var(--ink);
+	/* Multiples of 8px keep every dot of the font sharp. */
+	font: 24px/1.25 Fraktured, Menlo, Consolas, monospace;
+	-webkit-font-smoothing: antialiased; /* macOS otherwise thickens the dots */
+}
+
+main {
+	display: grid;
+	grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
+	gap: 0.6rem;
+	width: round(down, min(100vw, (100dvh - 18rem) * 1.75), 2px); /* whole pixels, or the fringes blur */
+	min-width: min(100vw, 44rem);
+	height: 100dvh;
+	margin: 0 auto;
+	padding: 10px;
+}
+
+#monitor {
+	width: min(100%, (100dvh - 18rem) * 1.75);
+	margin: 0 auto;
+	border: 2px solid var(--line);
+	padding: 4px;
+	background: #000;
+}
+
+canvas {
+	display: block;
+	width: 100%;
+	aspect-ratio: 280 / 160;
+	object-fit: cover;
+	object-position: top;
+	image-rendering: pixelated;
+}
+
+canvas.still {
+	object-fit: contain;
+}
+
+/* One box under the picture: it shows either the story or the commands. */
+#panel {
+	min-height: 0;
+	border: 2px solid var(--line);
+	padding: 12px 14px;
+	background: #000;
+}
+
+#dialogue,
+#commands {
+	height: 100%;
+}
+
+#dialogue {
+	display: flex;
+	flex-direction: column;
+	cursor: pointer;
+}
+
+#dialogue[hidden] {
+	display: none;
+}
+
+#commands {
+	display: flex;
+	flex-direction: column;
+}
+
+#commands[hidden] {
+	display: none;
+}
+
+/* Colour fringes as on an Apple II monitor; ui.js defines the filters, one per dot size. */
+#action,
+#text,
+#more,
+#heading,
+#options button {
+	filter: url("#fringe-3");
+}
+
+#dialogue p {
+	margin: 0;
+	white-space: pre-wrap;
+}
+
+#dialogue #action {
+	margin-bottom: 0.4rem;
+}
+
+#action::before {
+	content: ">";
+}
+
+#dialogue #action:empty {
+	display: none;
+}
+
+#text {
+	flex: 1;
+	min-height: 0;
+	max-width: 40ch;
+	overflow-y: auto;
+}
+
+#text span {
+	visibility: hidden;
+}
+
+#more {
+	align-self: end;
+	border: 0;
+	padding: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	line-height: 1;
+	cursor: pointer;
+}
+
+#more:focus {
+	outline: none;
+}
+
+#more.typing {
+	opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	#more:not(.typing) {
+		animation: blink 1s steps(2, jump-none) infinite;
+	}
+}
+
+@keyframes blink {
+	to {
+		opacity: 0.2;
+	}
+}
+
+#heading {
+	margin: 0 0 0.3rem;
+	font-size: inherit;
+	font-weight: 400;
+}
+
+#heading:empty {
+	display: none;
+}
+
+#options {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	min-height: 0;
+	overflow-y: auto;
+	scrollbar-color: #666 #000;
+}
+
+#options button {
+	display: block;
+	width: 100%;
+	border: 0;
+	padding: 0 1ch;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+/* Inverse video. */
+#options button:focus {
+	outline: none;
+	background: #fff;
+	color: #000;
+}
+
+@media (max-width: 44rem) {
+	body {
+		font-size: 16px;
+	}
+
+	main {
+		min-width: 0;
+		width: 100%;
+	}
+
+	#monitor {
+		width: 100%;
+	}
+
+	#action,
+	#text,
+	#more,
+	#heading,
+	#options button {
+		filter: url("#fringe-2");
+	}
+
+	#options button {
+		padding-block: 0.4rem;
+	}
+}
+
+.visually-hidden {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}

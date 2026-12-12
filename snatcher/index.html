@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fraktured Faebles: Menu Edition</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+	<h1 class="visually-hidden">Fraktured Faebles</h1>
+	<div id="monitor"><canvas id="screen" width="280" height="192" role="img" aria-label="Title screen"></canvas></div>
+	<div id="panel">
+		<section id="dialogue" aria-label="Story">
+			<p id="action"></p>
+			<p id="text" aria-hidden="true"></p>
+			<button id="more" type="button" aria-label="Continue">▼</button>
+		</section>
+		<nav id="commands" aria-label="Commands" hidden>
+			<h2 id="heading"></h2>
+			<ul id="options"></ul>
+		</nav>
+	</div>
+	<p id="spoken" class="visually-hidden" aria-live="polite"></p>
+</main>
+<script src="../web/data.js"></script>
+<script src="../web/world.js"></script>
+<script src="../web/rules.js"></script>
+<script src="../web/game.js"></script>
+<script src="../web/graphics.js"></script>
+<script src="menu.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

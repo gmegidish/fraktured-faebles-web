@@ -3,6 +3,8 @@
 A native HTML + JavaScript rewrite of the 1985 Apple II adventure by Dale Johnson and Rick Incrocci.
 
 - **Play:** open `web/index.html` in a browser. No server or build step.
+- **Menu edition (experiment):** open `snatcher/index.html`. Same engine, played with Snatcher-style menus.
+  Its Apple II font is built by `python3 tools/font.py` (needs fontTools).
 - **Extract:** `npm run extract` reads the two `.do` disk images next to this file and writes `web/data.js`
   (used by the game) and `extracted/` (PNG pictures, objects, animation frames and `texts.json`).
 - **Test:** `npm test` plays the walkthrough and random games on both the original 6502 program and the
