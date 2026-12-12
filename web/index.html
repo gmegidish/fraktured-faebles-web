@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fraktured Faebles</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+	<h1 class="visually-hidden">Fraktured Faebles</h1>
+	<canvas id="screen" width="280" height="192" role="img" aria-label="Title screen"></canvas>
+	<div id="transcript" role="log" aria-label="Story" tabindex="0"></div>
+	<form id="prompt" autocomplete="off">
+		<label for="command" class="visually-hidden">What do you do?</label>
+		<span aria-hidden="true">=&gt;</span>
+		<input id="command" type="text" maxlength="80" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go">
+	</form>
+	<footer>
+		<button type="button" id="color" aria-pressed="false">Monochrome</button>
+		<button type="button" id="sound" aria-pressed="true">Sound</button>
+		<details>
+			<summary>How to play</summary>
+			<p>Type one or two words: <kbd>N</kbd>, <kbd>GO BRANCH</kbd>, <kbd>GET KEY</kbd>, <kbd>LOOK FROG</kbd>.
+			<kbd>LOOK</kbd> lists what is here, <kbd>INVENTORY</kbd> what you carry, <kbd>BACK</kbd> undoes your last step.
+			<kbd>SAVE GAME</kbd> and <kbd>RESTORE GAME</kbd> keep seven games in this browser. Up and down arrows recall commands.</p>
+		</details>
+	</footer>
+</main>
+<script src="data.js"></script>
+<script src="world.js"></script>
+<script src="rules.js"></script>
+<script src="game.js"></script>
+<script src="graphics.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

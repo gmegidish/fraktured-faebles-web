@@ -1,0 +1,9 @@
+{
+	"name": "fraktured",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"extract": "node tools/extract.mjs",
+		"test": "node --test tests/*.test.mjs"
+	}
+}

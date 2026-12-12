@@ -1,0 +1,4515 @@
+{
+	"messages": [
+		{
+			"text": "\n\n F R A K T U R E D   F A E B L E S\n\n        - BY DALE JOHNSON -\n\n\n         COPYRIGHT (C) 1985\n      AMERICAN EAGLE SOFTWARE\n\nAN EVIL WITCH HAS CAST A SPELL UPON\nYOU, AND YOU HAVE BEEN DEPOSITED\nINTO THE MIDDLE OF A STRANGE FOREST.\n\nLUCKILY, THE WITCH DID NOT TAKE AWAY\nYOUR POWER TO RESOLVE PUZZLES.....\n\n\n\n\n\n\n\n\n\nFLIP THE DISK OVER AND HIT RETURN...",
+			"chime": false
+		},
+		{
+			"text": "\nSORRY, CAN'T DO THAT RIGHT NOW.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU CAN'T GO THAT WAY.\n",
+			"chime": false
+		},
+		{
+			"text": "\nWHICH WAY?\n",
+			"chime": false
+		},
+		{
+			"text": "\nNOTHING HAPPENS.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK.\n",
+			"chime": false
+		},
+		{
+			"text": "\nSORRY, YOUR ARMS ARE FULL.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU ALREADY HAVE IT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU DON'T HAVE IT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S A LONG PIECE OF STRING.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU CAN'T TAKE THAT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU CAN'T GO BACK NOW.\n",
+			"chime": false
+		},
+		{
+			"text": "\nI DON'T SEE IT HERE.\n",
+			"chime": false
+		},
+		{
+			"text": "IT'S A LARGE NEST WOVEN SECURELY\nONTO THE BRANCH.\n",
+			"chime": false
+		},
+		{
+			"text": "\nI CAN'T TELL YOU ANY MORE ABOUT IT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nI UNDERSTAND, BUT BE MORE SPECIFIC.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE WORM IS KINDA CUTE, BUT SLIMEY.\n",
+			"chime": false
+		},
+		{
+			"text": "NOT A BAD IDEA, BUT YOU'LL NEED\nSOMETHING ELSE FIRST.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHERE'S NOWHERE TO PUT IT.\n",
+			"chime": false
+		},
+		{
+			"text": "THE EGG APPEARS PERFECTLY ROUND AND\nHAS SOME DIMPLES ON IT.\n",
+			"chime": false
+		},
+		{
+			"text": "THERE'S A LOT OF BUZZING SOUNDS\nCOMING FROM THE HIVE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nHUH? TRY \"USE\".\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE HIVE SEEMS QUIET AT THIS TIME.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE APPLE LOOKS DELICIOUS.\n",
+			"chime": false
+		},
+		{
+			"text": "\nNO, BUT YOU'RE ON THE RIGHT TRACK.\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S VERY STURDY, YET FLEXIBLE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nRIP OFF SOME Z'S WITH THESE.\n",
+			"chime": false
+		},
+		{
+			"text": "THE WEATHERVANE INDICATES THAT THE\nWIND IS COMING FROM THE WEST.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE EGG IS MUCH TOO HARD TO EAT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE PIN HAS POPPED OPEN FROM THE\nFORCE OF BABY BEAR'S TANTRUM.\n",
+			"chime": false
+		},
+		{
+			"text": "IT'S MADE OF CLOTH. OBVIOUSLY\nPAMPERS HAVEN'T BEEN INVENTED YET.\n",
+			"chime": false
+		},
+		{
+			"text": "YOU ARE ATTACKED AND STUNG BY BEES!\nLUCKILY YOU SURVIVE THE ATTACK.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU'VE ALREADY DONE THAT.\n",
+			"chime": false
+		},
+		{
+			"text": "YOU ARE ATTACKED AND PECKED BY A\nGIGANTIC BIRD! LUCKILY, YOU SURVIVE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nHUH? TRY \"GET\" OR \"MOVE\".\n",
+			"chime": false
+		},
+		{
+			"text": "\nI REFUSE TO DO THAT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE PIG WANTS TO PLAY FIRST.\n",
+			"chime": false
+		},
+		{
+			"text": "\nJUST A RUN OF THE MILL POND.\n",
+			"chime": false
+		},
+		{
+			"text": "\nGOOD IDEA, NOW TELL ME HOW.\n",
+			"chime": false
+		},
+		{
+			"text": "\nHUH? TRY \"LOOK\".\n",
+			"chime": false
+		},
+		{
+			"text": "NOT A GOOD IDEA. BABY MAY BE SMALL\nBUT HIS CLAWS CAN RIP YOU TO SHREDS.\n",
+			"chime": false
+		},
+		{
+			"text": "\nSORRY, IT'S PERMANENTLY ATTACHED.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. UMMMMPH! HE'S HEAVY BUT YOU\nDID IT. THERE'S SOMETHING UNDER HIM.\n",
+			"chime": true
+		},
+		{
+			"text": "\nBEAUTY WAKES AND YELLS 'EEEEEYUK!!'\n",
+			"chime": true
+		},
+		{
+			"text": "\nYOU HAVE: NOTHING.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU HAVE:",
+			"chime": false
+		},
+		{
+			"text": "BEAUTY HAS PASSED OUT AFTER A LONG\nNIGHT OF PARTYING.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK, YOU HAVE DEVOURED THE HONEY.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHERE'S NO USE FOR IT HERE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nCAN'T. BABY IS LAYING ON IT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nCAN'T EAT THAT.\n",
+			"chime": false
+		},
+		{
+			"text": "IT'S TOO LATE TO BE SORRY...\nNEXT TIME BE BETTER PREPARED...\n",
+			"chime": false
+		},
+		{
+			"text": "\n\n",
+			"chime": true
+		},
+		{
+			"text": "\nTHE UPPER BRANCHES WON'T HOLD YOU.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE FROG EYES THE BUG AND QUICKLY\nJUMPS OVER AND DEVOURS IT!\n",
+			"chime": true
+		},
+		{
+			"text": "\nPAPA BEAR EATS THE FISH, AND SAYS,\n\"THANKS, THAT WAS GOOD, BUT I THINK\n",
+			"chime": true
+		},
+		{
+			"text": "THERE'S A BUG IN THIS PROGRAM...\"\n",
+			"chime": false
+		},
+		{
+			"text": "\nI'M NOT SURE WHAT YOU MEAN...\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S A RARE OVERPROTECTIVE\nTREE-DWELLING AMERICAN EAGLE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nSAY WHAT?\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S A 'W' FROM THE WEATHERVANE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nREAL GOOD FOR BAD BREATH!\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE BIRD HAS A VERY SALTY TAIL.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOH-OH, THE SPLASH YOU MADE SCARED\nTHE FROG AWAY.\n",
+			"chime": true
+		},
+		{
+			"text": "\nOK! YOU HAVE BEEN TRANSFORMED INTO\nA FROG!\n",
+			"chime": true
+		},
+		{
+			"text": "\nYOU'RE A PRETTY GOOD ADVENTURER.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU'RE A PRETTY CUTE LOOKING FROG.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU'RE A VERY HANDSOME PRINCE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU DON'T FIT THROUGH THE CRACK.\n",
+			"chime": false
+		},
+		{
+			"text": "\nCAN'T. THERE'S A BIG BAD WOLF HERE.\n",
+			"chime": false
+		},
+		{
+			"text": "GOLDI COMBS HER LOCKS, AND LEAVES,\nSAYING, 'THANKS, THESE ARE FOR YOU.'\n",
+			"chime": false
+		},
+		{
+			"text": "\nGIVING IT AWAY NOW WON'T HELP YOU.\n",
+			"chime": false
+		},
+		{
+			"text": "'HONEY IN THE HIVE, IF YOU PLEASE...\nSAY ABRACADABRA AND REMOVE THE BEES.'\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE FROG LOOKS LIKE HE COULD CROAK.\n",
+			"chime": false
+		},
+		{
+			"text": "RIP SAYS 'THANKS, I NEEDED THAT!'\nAS HE LEAVES, HE DROPS SOMETHING.\n",
+			"chime": false
+		},
+		{
+			"text": "\nFROGS ARE TOO SMALL TO CARRY THINGS.\n",
+			"chime": false
+		},
+		{
+			"text": "THE PRINCE LOOKS AT YOU AND SAYS,\n'OK FROG, WHAT'S THE PASSWORD?'\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE RABBIT SAYS, 'ON TIME!' HE DROPS\nSOMETHING AND QUICKLY HOPS AWAY.\n",
+			"chime": true
+		},
+		{
+			"text": "HE SAYS, 'OH DEAR, I THINK I AM LATE\nFOR A DATE, BUT I AM NOT SURE...'\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHERE'S NOTHING ON THE OTHER SIDE.\n",
+			"chime": false
+		},
+		{
+			"text": "DO YOU WISH TO PLAY AGAIN? ",
+			"chime": false
+		},
+		{
+			"text": "'BEGGING YOUR PARDON, PRINCEY, BUT\nTHERE'S NOT ENOUGH GOODIES HERE...'\n",
+			"chime": false
+		},
+		{
+			"text": "\nOOPS, INTO THE POND AND GONE...\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE SALT HAS DISINTEGRATED....\n",
+			"chime": true
+		},
+		{
+			"text": "\n\n\nOK, HIT RESET TO BOOT NEXT DISK...",
+			"chime": false
+		},
+		{
+			"text": "\n'THE ONLY KEY NOW IS BLIND LUCK...'\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE BUG QUICKLY FLIES AWAY....\n",
+			"chime": true
+		},
+		{
+			"text": "\n \n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU CANNOT HIGH-JUMP THE BRAMBLES.\n",
+			"chime": false
+		},
+		{
+			"text": "THE FISH ARE A RARE BREED OF\n'FRECKLED BERRY TAILS'.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE FISH ARE TOO FAST FOR THAT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU CAN KISS THAT IDEA OFF.\n",
+			"chime": false
+		},
+		{
+			"text": "\nKICKING IT WON'T WORK.\n",
+			"chime": false
+		},
+		{
+			"text": "\nBITING IT IS NOT THE ANSWER.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. YOUR BREATH NOW SMELLS GREAT!\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE NEST IS SECURELY FASTENED.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE SALT CANNOT BE REMOVED.\n",
+			"chime": false
+		},
+		{
+			"text": "\nFROGS DON'T EAT APPLES.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHAT'S NOT POSSIBLE RIGHT NOW.\n",
+			"chime": false
+		},
+		{
+			"text": "SHE SAYS, \"I THINK I HAVE WHAT PAPA\nWANTS, BUT I CAN'T GO IN, MY HAIR IS\nSUCH A MESS!\"\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S A HUGE OAK TREE.\n",
+			"chime": false
+		},
+		{
+			"text": "PAPA BEAR BANGS HIS PAW DOWN AND\nSAYS, 'PORRIDGE AGAIN!? HOW ABOUT\nSOME REAL BEAR FOOD FOR A CHANGE!!'\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU HEAR, 'WELL, GO FIND THE BUG.'\n",
+			"chime": false
+		},
+		{
+			"text": "\nAMEN!\n",
+			"chime": false
+		},
+		{
+			"text": "\nETCHINGS ON THE WALL READ:\n'YORA CROKER 2BA PRINCE TELLIM ",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S FAR OUT OF YOUR REACH.\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT READS 'WHEN IT RAINS, IT POURS..'\n",
+			"chime": false
+		},
+		{
+			"text": "SHE SAYS, 'PAPA IS TIRED OF PORRIDGE\nBUT AT LEAST BABY BEAR LIKED IT.\nMAYBE IT NEEDS A LITTLE SALT...'\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. AT WHAT?\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S STRONG ENOUGH TO HOLD YOU.\n",
+			"chime": false
+		},
+		{
+			"text": "OK, YOU FOUND SOMETHING IN ONE OF\nHIS POCKETS.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU HEAR, 'SEARCH YOURSELF!'\n",
+			"chime": false
+		},
+		{
+			"text": "YOU CAN'T GET NEAR HIM. HE IS CRYING\nAND HOLLERING, 'ZERT, ZERT!'\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S LIGHTING UP THE PARTY.\n",
+			"chime": false
+		},
+		{
+			"text": "RIP WAKES UP AND SAYS, 'I THOUGHT I\nWAS DREAMING THE FIRST TIME, BUT NOW\nI KNOW I AIN'T! HANDS OFF, CREEP!'\n",
+			"chime": false
+		},
+		{
+			"text": "BABY SMASHES THE HIVE AND SPLATTERS\nHONEY. HE EATS SOME AND FALLS ASLEEP.\n",
+			"chime": false
+		},
+		{
+			"text": "YOU RIP OPEN THE PACKET AND NOW HAVE\nA HANDFUL OF SALT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nBABY BEAR IS SOUND ASLEEP.\n\n",
+			"chime": false
+		},
+		{
+			"text": "\nHE'S TRYING TO RIP OFF THE GOODIES!\n",
+			"chime": false
+		},
+		{
+			"text": "\nHE LOOKS AT YOU HAPPILY BUG-EYED.\n",
+			"chime": false
+		},
+		{
+			"text": "\nLIPTON'S, OF COURSE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. RIP WAKES UP WITH A SNORT.\n",
+			"chime": false
+		},
+		{
+			"text": "RED SAYS 'THE GOODIES ARE THE KEY SO\nDON'T GO EAST WITHOUT IT, AND PLEASE\nGET THIS GUY OFF MY BACK!'\n",
+			"chime": false
+		},
+		{
+			"text": "\nM123\n",
+			"chime": false
+		},
+		{
+			"text": "\nRED IS SMILING GRATEFULLY.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTSK, TSK!\n",
+			"chime": true
+		},
+		{
+			"text": "\nM126\n",
+			"chime": false
+		},
+		{
+			"text": "\nRIP IS FAST ASLEEP.\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S A BASKET OF GOODIES.\n",
+			"chime": false
+		},
+		{
+			"text": "\nRIP IS EYEING YOU SUSPICIOUSLY.\n",
+			"chime": false
+		},
+		{
+			"text": "\n\n\n\n\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S NOT FOR SALE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nM132\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK, YOU'RE WIDE AWAKE NOW!\n",
+			"chime": false
+		},
+		{
+			"text": "PAPA SAYS, 'THANKS, BUT NO DESERT\nBEFORE THE MAIN COURSE.'\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE HIVE IS TOO TOUGH TO BREAK OPEN.\n",
+			"chime": false
+		},
+		{
+			"text": "\nM136\n",
+			"chime": false
+		},
+		{
+			"text": "\nM137\n",
+			"chime": false
+		},
+		{
+			"text": "NOT A GOOD IDEA. HE'S A REAL\nBEAR WHEN HE WAKES UP.\n",
+			"chime": false
+		},
+		{
+			"text": "\nM139\n",
+			"chime": false
+		},
+		{
+			"text": "\nM140\n",
+			"chime": false
+		},
+		{
+			"text": "\nM141\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHERE'S NO NEED TO BE SORRY.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK, BUT WATCH YOUR MOUTH....\n",
+			"chime": true
+		},
+		{
+			"text": "\nSORRY, PICK THINGS UP ONE AT A TIME.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU ARE TOO BIG TO FIT IN THE HOLE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU'RE NOT A TREE FROG!\n",
+			"chime": false
+		},
+		{
+			"text": "\nM147\n",
+			"chime": false
+		},
+		{
+			"text": "\nM148\n",
+			"chime": false
+		},
+		{
+			"text": "\nM149\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK! YOU HAVE BEEN TRANSFORMED INTO\nA FROG! BUT YOU DROPPED YOUR LOAD!\n",
+			"chime": true
+		},
+		{
+			"text": "\nIT'S COMMON TABLE SALT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S REAL SWEET AND STICKY.\n",
+			"chime": false
+		},
+		{
+			"text": "\nRIP IS NOT VERY RECEPTIVE...\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT READS, 'GOLF SEASON NOW OPEN'\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT READS, ' OLF SEASON NOW OPEN'\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT READS, 'WOLF SEASON NOW OPEN'\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK, BUT YOU HAD TO DROP YOUR LOAD.\n",
+			"chime": true
+		},
+		{
+			"text": "OK, BUT PART OF THE SIGN FELL OFF\nAND ROLLED AWAY.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE WOLF TAKES ONE LOOK AT THE SIGN\nAND RUNS AWAY!\n",
+			"chime": true
+		},
+		{
+			"text": "\nBUZZZZZZZZ....\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK, I PUT THE HONEY ON THE LETTER.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK, I PUT THE LETTER ON THE SIGN.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE LETTER WON'T STICK TO THE SIGN.\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT IS PERMANENTLY ATTACHED.\n",
+			"chime": false
+		},
+		{
+			"text": "IT'S A VERY LONG HIGH BRANCH THAT\nOVERLOOKS GRAMMA'S BACKYARD.\n",
+			"chime": false
+		},
+		{
+			"text": "IT READS:\n'ONE GOOD TURN DESERVES ANOTHER'\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S AN UNBEARABLY SMELLY FISH.\n",
+			"chime": false
+		},
+		{
+			"text": "\nYOU DON'T FIT INTO A 4-INCH HOLE!\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT READS, 'SAY WENDI'\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT LOOKS TASTY. IT READS 'EAT ME!'\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. YOU CAUGHT A FISH!\n",
+			"chime": true
+		},
+		{
+			"text": "\nTHE KEY IS TOO TOUGH TO EAT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE HOLE IS ABOUT 4 INCHES WIDE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. THANKS, THE KEY WAS DELICIOUS!\n",
+			"chime": false
+		},
+		{
+			"text": "HE GIVES YOU A CARD AND SAYS 'THANKS!\n",
+			"chime": false
+		},
+		{
+			"text": "I'LL TRY TO FIND SOME USE FOR THIS.'\n",
+			"chime": false
+		},
+		{
+			"text": "OFF AND ON I'LL STICK ONE IN THE\nSTICKERS IF I FIND MORE GOODIES...'\n",
+			"chime": false
+		},
+		{
+			"text": "HE SAYS, 'CAN YOU PLEASE HELP ME?\nI HAVEN'T HAD A BITE IN WEEKS...'\n",
+			"chime": false
+		},
+		{
+			"text": "\nCRUEL....\n",
+			"chime": true
+		},
+		{
+			"text": "\nNO ONE HERE SEEMS INTERESTED...\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT READS, 'TEA PARTY - ADMIT ONE'\n",
+			"chime": false
+		},
+		{
+			"text": "\nHE SAYS, 'INVITATION ONLY...'\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE HATTER TAKES THE CARD AND\nESCORTS YOU INTO THE QUEEN'S PAD.\n",
+			"chime": true
+		},
+		{
+			"text": "\nYOU'VE BEEN THROWN OUT!\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. NOTHING FOUND.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. FOUND SOMETHING!\n",
+			"chime": false
+		},
+		{
+			"text": "\nM187\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE BEGGAR TAKES IT AND SAYS 'THANKS,\n",
+			"chime": false
+		},
+		{
+			"text": "THE BEGGAR LEAVES, SAYING 'HRRMMPH!\nOBVIOUSLY YOU HAVE NO GOODIES FOR ME!'\n",
+			"chime": false
+		},
+		{
+			"text": "\n",
+			"chime": false
+		},
+		{
+			"text": "\n|\u000b\u0019I\np\f\u001cW%P|y\u0019I\nu&\u000b|{\u0019I\np\n\u001c*%P|]\u0019I\nu&\u000b|Eut]|*u",
+			"chime": false
+		},
+		{
+			"text": "\n|ptimaey}quimaey}qujnbfz~rvjnbfz~rvkocg{swkocg{swhl`dx|pthl`dx|ptimaey}quimaey}qujnbfz~rvjnbfz~rvkocg{swkocg{swhl`dx|pthl`dx|ptimaey}quimaey}qu***eeX_\nuw\u001c\u001buuuwX\\17qqJ7q;JMu\u001bu@u\u0012uQtct7qSt+t\u000ew#w\tw7qSvov7q&vDvjv\fv7q\u001dq7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q7q**}J}J/[ZEEEEEEEEEEEEEEZ[XY*.\u000f\u0001\u0011J*EAj)?{\u001dv'J\f&\u001b\u001e\u0016~-J\u000f&\u001b\u001e\u001e~%J\u000f&\u001b\u001e\u001ev7Z?sn9J\nZ%%J/]\\_^^^^_\\]*)M\u000fWu*E_J",
+			"chime": false
+		},
+		{
+			"text": "\n",
+			"chime": false
+		},
+		{
+			"text": "\nWQ]Eu\u0015TWQ]Eu\u0015TWQ]Eu\u0015TWQ]Eu\u0015TWQ]Eu\u0015TWQ]Eu\u0015TWQ]Eu\u0015TWQ]Eu\u0015TWQ]Eu\u0015TWQ]Eu\u0015",
+			"chime": false
+		},
+		{
+			"text": "\n",
+			"chime": false
+		},
+		{
+			"text": "\nIRECTION.\n",
+			"chime": false
+		},
+		{
+			"text": "\nN THROWN OUT!\n",
+			"chime": false
+		},
+		{
+			"text": "\n...",
+			"chime": false
+		},
+		{
+			"text": "\n\n",
+			"chime": false
+		},
+		{
+			"text": "Y O U   W I N!!\nYOU'VE SCORED ",
+			"chime": false
+		},
+		{
+			"text": "\nTHE PIG TAKES THE EGG, TEES IT UP,\nTAKES A BIG SWING, AND HITS IT ONTO\nTHE ROOF OF THE DISTANT HOUSE.\n",
+			"chime": true
+		},
+		{
+			"text": "RED WON'T LET YOU NEAR HER BASKET.\n",
+			"chime": false
+		},
+		{
+			"text": "BUT SHE DROPS SOMETHING FOR YOU.\n",
+			"chime": false
+		},
+		{
+			"text": "THE HOUSE IS A LONG WAYS AWAY, BUT I\nCAN SEE A WEATHERVANE ON THE ROOF.\n",
+			"chime": false
+		},
+		{
+			"text": "\nONLY PRINCES CAN DO THAT.\n",
+			"chime": false
+		},
+		{
+			"text": "PAPA BANGS HIS PAW DOWN AND GROWLS,\n'HANDS OFF!'\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE HOUSE IS TOO FAR AWAY FOR THAT.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE PORRIDGE LOOKS PRETTY BLAND.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE PORRIDGE IS COVERED WITH SALT.\n",
+			"chime": false
+		},
+		{
+			"text": "OK. GRAMMA NIBBLES THE APPLE AND\nSCREAMS AS SOMETHING CRAWLS OUT!\n",
+			"chime": false
+		},
+		{
+			"text": "\nGRAMMA SAYS \"WHERE'S MY GOODIES?\"\n",
+			"chime": false
+		},
+		{
+			"text": "\nGRAMMA IS IN A STATE OF SHOCK.\n",
+			"chime": false
+		},
+		{
+			"text": "OK, YOU WERE SO HUNGRY THAT YOU\nDEVOURED THE APPLE IN ONE BITE!\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK, THE BIRD DEVOURED THE WORM.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE FALL WOULD BE FATAL FROM HERE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTRY A DIRECTION.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHERE'S NOTHING IN THE HOLE.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOUCH! YOU GOTTA BE KIDDING!\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE APPLE HAS BEEN NIBBLED ON.\n",
+			"chime": false
+		},
+		{
+			"text": "\nVAIN, VAIN.\n",
+			"chime": false
+		},
+		{
+			"text": "THE PRINCE THINKS YOU ARE BITING HIM\nAND KICKS YOU IN THE RIBBITS!\n",
+			"chime": false
+		},
+		{
+			"text": "THE PIG IS STANDING HERE WITH A GOLF\nCLUB IN HIS HAND WAITING TO TEE OFF.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE PIG LOOKS LIKE HE'S TEED OFF.\n",
+			"chime": false
+		},
+		{
+			"text": "PAPA GRABS THE SALT AND POURS IT ON\nTHE PORRIDGE. HE TASTES IT AND SAYS,\n'NO GOOD! I WANT BEAR FOOD!'\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK, I SALTED THE BIRD'S TAIL.\n",
+			"chime": false
+		},
+		{
+			"text": "OK, ALL IS DROPPED.\n",
+			"chime": false
+		},
+		{
+			"text": "THE BRAMBLES ARE SO PRICKLY THAT YOU\nCANNOT GET THROUGH THEM.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE QUEEN SAYS 'HANDS OFF, PRINCEY!'\n",
+			"chime": false
+		},
+		{
+			"text": "\nIT'S A RARE GIMMETOODA CROKER.\n",
+			"chime": false
+		},
+		{
+			"text": "\nTHE PRINCE BENDS DOWN, KISSES YOU,\nAND YOUR HEAD SPINS FOR A MOMENT.\n",
+			"chime": true
+		},
+		{
+			"text": "\nM231\n",
+			"chime": false
+		},
+		{
+			"text": "\nM232\n",
+			"chime": false
+		},
+		{
+			"text": "\nM233\n",
+			"chime": false
+		},
+		{
+			"text": "\nM234\n",
+			"chime": false
+		},
+		{
+			"text": "\nM235\n",
+			"chime": false
+		},
+		{
+			"text": "\nM236\n",
+			"chime": false
+		},
+		{
+			"text": "\nM237\n",
+			"chime": false
+		},
+		{
+			"text": "\nM238\n",
+			"chime": false
+		},
+		{
+			"text": "\nM239\n",
+			"chime": false
+		},
+		{
+			"text": "\nM240\n",
+			"chime": false
+		},
+		{
+			"text": "\nM241\n",
+			"chime": false
+		},
+		{
+			"text": "\n\n",
+			"chime": false
+		},
+		{
+			"text": " POINTS!\n",
+			"chime": false
+		},
+		{
+			"text": "\nM244\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. TIME PASSES.\n",
+			"chime": false
+		},
+		{
+			"text": "\nOK. TIME PASSES QUICKLY.\n",
+			"chime": false
+		},
+		{
+			"text": "\nM247\n",
+			"chime": false
+		},
+		{
+			"text": "\n\nDO YOU REALLY WISH TO QUIT NOW? ",
+			"chime": false
+		},
+		{
+			"text": "\nTHE HATTER WON'T LET YOU PASS...",
+			"chime": false
+		}
+	],
+	"rooms": [
+		{
+			"description": "ZERO.\n",
+			"title": "UNDER A BIG TREE",
+			"exitNames": "N S E W",
+			"exits": [
+				9,
+				4,
+				11,
+				6,
+				2,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE IN THE MIDDLE OF FRAKTURED\nFOREST NEXT TO A BIG TREE.\n",
+			"title": "UNDER A BIG TREE",
+			"exitNames": "N S E W",
+			"exits": [
+				9,
+				4,
+				11,
+				6,
+				2,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE IN A BIG TREE NEAR A BRANCH.\n\n",
+			"title": "IN BIG TREE",
+			"exitNames": "UP DOWN",
+			"exits": [
+				null,
+				null,
+				null,
+				null,
+				3,
+				1
+			]
+		},
+		{
+			"description": "YOU ARE AT THE TOP OF A BIG TREE.\nTHERE'S A BIRD ON A BRANCH HERE.\n",
+			"title": "TOP OF BIG TREE",
+			"exitNames": "DOWN",
+			"exits": [
+				null,
+				null,
+				null,
+				null,
+				null,
+				2
+			]
+		},
+		{
+			"description": "YOU ARE NEXT TO A SMALL POND.\nTHERE'S A FROG SITTING IN THE POND.\n",
+			"title": "BY SMALL POND",
+			"exitNames": "N W",
+			"exits": [
+				1,
+				null,
+				null,
+				5,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU'RE IN A CLEARING.\nRIP VAN WINKLE IS SLEEPING HERE.\n",
+			"title": "CLEARING",
+			"exitNames": "EAST",
+			"exits": [
+				null,
+				null,
+				4,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE BY THE THREE BEARS' HOUSE.\nGOLDILOCKS IS STANDING HERE LOOKING\nPRETTY DISTRESSED ABOUT SOMETHING.\n",
+			"title": "BY THREE BEARS HOUSE",
+			"exitNames": "N E",
+			"exits": [
+				7,
+				null,
+				1,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE IN THE THREE BEARS' HOUSE.\nTHEY ARE ABOUT TO HAVE PORRIDGE FOR\nDINNER, BUT PAPA SEEMS UPSET!\n",
+			"title": "IN THREE BEARS HOUSE",
+			"exitNames": "N S",
+			"exits": [
+				8,
+				6,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE IN BABY BEAR'S ROOM.\nBABY BEAR IS IN HIS CRIB\nSCREAMING AND HOLLERING!\n",
+			"title": "IN BABY BEAR ROOM",
+			"exitNames": "SOUTH",
+			"exits": [
+				null,
+				7,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE AT THE 3 PIGS GOLF COURSE.\nTHERE'S A PIG WITH A GOLF CLUB HERE.\n",
+			"title": "3 PIGS GOLF COURSE",
+			"exitNames": "N S",
+			"exits": [
+				10,
+				1,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU'RE ON THE GREEN. A WHITE RABBIT\nIS HERE NEXT TO A SMALL HOLE.\n",
+			"title": "ON THE GREEN",
+			"exitNames": "SOUTH",
+			"exits": [
+				null,
+				9,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU'RE ON THE PATH TO GRAMMA'S HOUSE.\nA BIG BAD WOLF IS TRYING TO SNATCH\nA BASKET FROM RED RIDING HOOD!\n",
+			"title": "BY GRAMMA'S HOUSE",
+			"exitNames": "E W",
+			"exits": [
+				null,
+				null,
+				45,
+				1,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE INSIDE GRAMMA'S HOUSE.\nGRAMMA IS DOZING OFF...\n",
+			"title": "IN GRAMMA'S HOUSE",
+			"exitNames": "WEST",
+			"exits": [
+				null,
+				null,
+				null,
+				45,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU ARE UNDERWATER IN A SMALL POND.\nTHERE'S A SMALL CRACK TO THE EAST.\n",
+			"title": "IN THE POND",
+			"exitNames": "UP EAST",
+			"exits": [
+				null,
+				null,
+				null,
+				null,
+				4,
+				null
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU HAVE CRAWLED OUT TO THE END OF\nA VERY, VERY LONG BRANCH.\n",
+			"title": "OUT ON A LIMB",
+			"exitNames": "WEST",
+			"exits": [
+				null,
+				null,
+				null,
+				2,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE INSIDE A SMALL HOLE.\nTHERE ARE ETCHINGS ON THE WALL.\n",
+			"title": "INSIDE HOLE",
+			"exitNames": "UP",
+			"exits": [
+				null,
+				null,
+				null,
+				null,
+				10,
+				null
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "YOU HAVE WON THE GAME",
+			"exitNames": "NONE",
+			"exits": [
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "YOU ARE DECEASED",
+			"exitNames": "NONE",
+			"exits": [
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "THIS GAME IS OVER",
+			"exitNames": "NONE",
+			"exits": [
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU SWIM THROUGH THE CRACK AND ARE\nARE ON DRY LAND. SITTING IN FRONT\nOF YOU IS A MAGNIFICENT PRINCE.\n",
+			"title": "DRY LAND BY CRACK",
+			"exitNames": "WEST",
+			"exits": [
+				null,
+				null,
+				null,
+				17,
+				null,
+				null
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "WRONG PLACE!\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "",
+			"title": "DRY LAND BY CRACK",
+			"exitNames": "NORTH",
+			"exits": [
+				41,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE IN FRONT OF A BRAMBLE BUSH.\nBEYOND THE BUSH IS A CASTLE TOWER.\n",
+			"title": "BY BRAMBLE BUSH",
+			"exitNames": "S E W",
+			"exits": [
+				null,
+				40,
+				43,
+				42,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU ARE IN GRAMMA'S BACKYARD.\n\n",
+			"title": "GRAMMA'S BACKYARD",
+			"exitNames": "EAST",
+			"exits": [
+				null,
+				null,
+				41,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU'RE OUTSIDE THE QUEEN'S PAD.\nA MAD HATTER STANDS BY THE DOOR.\n",
+			"title": "QUEEN'S PAD",
+			"exitNames": "E W",
+			"exits": [
+				null,
+				null,
+				null,
+				41,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU'RE AT THE QUEEN'S TEA PARTY.\nTHE GUESTS ARE AT A CANDLELIT TABLE\nABOUT TO FEAST ON MINTS AND TEA.\n",
+			"title": "TEA PARTY",
+			"exitNames": "WEST",
+			"exits": [
+				null,
+				null,
+				null,
+				43,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU'RE ON AN E/W PATH. A BLIND\nBEGGAR MAN SAYS 'CAN YOU HELP ME?\nI HAVEN'T HAD A BITE IN WEEKS...'\n",
+			"title": "EAST-WEST PATH",
+			"exitNames": "E W",
+			"exits": [
+				null,
+				null,
+				12,
+				11,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "A GREAT VAULT! BUT YOU HAD TO DROP\nEVERYTHING BEHIND IN THE PROCESS.\nYOU ARE IN SLEEPING BEAUTY'S ROOM.\n",
+			"title": "SLEEPING BEAUTY'S ROOM",
+			"exitNames": "NONE",
+			"exits": [
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		{
+			"description": "YOU'RE IN THE ALLEY OF FILTHMOUTH.\n",
+			"title": "ALLEY OF FILTHMOUTH",
+			"exitNames": "NONE",
+			"exits": [
+				51,
+				51,
+				51,
+				51,
+				51,
+				51
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "ZERO.\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"description": "YOU DON'T EXIST.\n\n",
+			"title": "BACK TO YOUR ROOM!",
+			"exitNames": "ANY WAY",
+			"exits": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				1
+			]
+		}
+	],
+	"vocabulary": [
+		[
+			"",
+			0,
+			0,
+			0
+		],
+		[
+			"GO",
+			1,
+			1,
+			0
+		],
+		[
+			"RUN",
+			1,
+			1,
+			0
+		],
+		[
+			"WALK",
+			1,
+			1,
+			0
+		],
+		[
+			"N",
+			2,
+			1,
+			0
+		],
+		[
+			"NORTH",
+			2,
+			1,
+			0
+		],
+		[
+			"S",
+			2,
+			2,
+			0
+		],
+		[
+			"SOUTH",
+			2,
+			2,
+			0
+		],
+		[
+			"E",
+			2,
+			3,
+			0
+		],
+		[
+			"EAST",
+			2,
+			3,
+			0
+		],
+		[
+			"W",
+			2,
+			4,
+			0
+		],
+		[
+			"WEST",
+			2,
+			4,
+			0
+		],
+		[
+			"U",
+			2,
+			5,
+			0
+		],
+		[
+			"UP",
+			2,
+			5,
+			0
+		],
+		[
+			"D",
+			2,
+			6,
+			0
+		],
+		[
+			"DOWN",
+			2,
+			6,
+			0
+		],
+		[
+			"NE",
+			2,
+			7,
+			0
+		],
+		[
+			"NW",
+			2,
+			8,
+			0
+		],
+		[
+			"SE",
+			2,
+			9,
+			0
+		],
+		[
+			"SW",
+			2,
+			10,
+			0
+		],
+		[
+			"LOOK",
+			3,
+			1,
+			0
+		],
+		[
+			"SCORE",
+			3,
+			2,
+			0
+		],
+		[
+			"INVEN",
+			3,
+			3,
+			0
+		],
+		[
+			"BACK",
+			3,
+			4,
+			0
+		],
+		[
+			"GET",
+			3,
+			5,
+			0
+		],
+		[
+			"DROP",
+			3,
+			6,
+			0
+		],
+		[
+			"USE",
+			3,
+			7,
+			0
+		],
+		[
+			"SORRY",
+			3,
+			8,
+			0
+		],
+		[
+			"THROW",
+			3,
+			9,
+			0
+		],
+		[
+			"HELP",
+			3,
+			10,
+			0
+		],
+		[
+			"SAY",
+			3,
+			11,
+			0
+		],
+		[
+			"ABRAC",
+			3,
+			12,
+			0
+		],
+		[
+			"ABRA",
+			3,
+			12,
+			0
+		],
+		[
+			"ARACA",
+			3,
+			13,
+			0
+		],
+		[
+			"MOVE",
+			3,
+			14,
+			0
+		],
+		[
+			"KILL",
+			3,
+			15,
+			0
+		],
+		[
+			"BREAK",
+			3,
+			16,
+			0
+		],
+		[
+			"EAT",
+			3,
+			17,
+			0
+		],
+		[
+			"SWALL",
+			3,
+			17,
+			0
+		],
+		[
+			"INGES",
+			3,
+			17,
+			0
+		],
+		[
+			"DRINK",
+			3,
+			18,
+			0
+		],
+		[
+			"OFF",
+			3,
+			19,
+			0
+		],
+		[
+			"ON",
+			3,
+			20,
+			0
+		],
+		[
+			"ENTER",
+			3,
+			21,
+			0
+		],
+		[
+			"EXIT",
+			3,
+			22,
+			0
+		],
+		[
+			"OPEN",
+			3,
+			23,
+			0
+		],
+		[
+			"CLOSE",
+			3,
+			24,
+			0
+		],
+		[
+			"WENDI",
+			3,
+			25,
+			0
+		],
+		[
+			"UNLOC",
+			3,
+			26,
+			0
+		],
+		[
+			"HIT",
+			3,
+			27,
+			0
+		],
+		[
+			"KISS",
+			3,
+			28,
+			0
+		],
+		[
+			"KICK",
+			3,
+			29,
+			0
+		],
+		[
+			"BITE",
+			3,
+			30,
+			0
+		],
+		[
+			"FEED",
+			3,
+			31,
+			0
+		],
+		[
+			"FUCK",
+			3,
+			32,
+			0
+		],
+		[
+			"SHIT",
+			3,
+			32,
+			0
+		],
+		[
+			"DAMN",
+			3,
+			32,
+			0
+		],
+		[
+			"FUCKE",
+			3,
+			32,
+			0
+		],
+		[
+			"CLIMB",
+			3,
+			33,
+			0
+		],
+		[
+			"SWIM",
+			3,
+			34,
+			0
+		],
+		[
+			"PULL",
+			3,
+			35,
+			0
+		],
+		[
+			"DRAG",
+			3,
+			35,
+			0
+		],
+		[
+			"PUSH",
+			3,
+			36,
+			0
+		],
+		[
+			"PRESS",
+			3,
+			36,
+			0
+		],
+		[
+			"TURN",
+			3,
+			37,
+			0
+		],
+		[
+			"TWIST",
+			3,
+			37,
+			0
+		],
+		[
+			"FLIP",
+			3,
+			37,
+			0
+		],
+		[
+			"FILL",
+			3,
+			38,
+			0
+		],
+		[
+			"EMPTY",
+			3,
+			39,
+			0
+		],
+		[
+			"SHOOT",
+			3,
+			40,
+			0
+		],
+		[
+			"PRAY",
+			3,
+			41,
+			0
+		],
+		[
+			"RUB",
+			3,
+			42,
+			0
+		],
+		[
+			"PET",
+			3,
+			43,
+			0
+		],
+		[
+			"CLEAN",
+			3,
+			44,
+			0
+		],
+		[
+			"BLOW",
+			3,
+			45,
+			0
+		],
+		[
+			"PAY",
+			3,
+			46,
+			0
+		],
+		[
+			"FOLLO",
+			3,
+			47,
+			0
+		],
+		[
+			"QUIT",
+			3,
+			48,
+			0
+		],
+		[
+			"READ",
+			3,
+			49,
+			0
+		],
+		[
+			"DEPOS",
+			3,
+			50,
+			0
+		],
+		[
+			"GIVE",
+			3,
+			51,
+			0
+		],
+		[
+			"SAVE",
+			3,
+			52,
+			0
+		],
+		[
+			"RESTO",
+			3,
+			53,
+			0
+		],
+		[
+			"GAME",
+			3,
+			54,
+			0
+		],
+		[
+			"WITH",
+			3,
+			55,
+			0
+		],
+		[
+			"BUY",
+			3,
+			56,
+			0
+		],
+		[
+			"PRY",
+			3,
+			57,
+			0
+		],
+		[
+			"BOUNC",
+			3,
+			58,
+			0
+		],
+		[
+			"ROLL",
+			3,
+			59,
+			0
+		],
+		[
+			"PLAY",
+			3,
+			60,
+			0
+		],
+		[
+			"SCARE",
+			3,
+			61,
+			0
+		],
+		[
+			"WAVE",
+			3,
+			62,
+			0
+		],
+		[
+			"INSER",
+			3,
+			63,
+			0
+		],
+		[
+			"PUT",
+			3,
+			63,
+			0
+		],
+		[
+			"PLACE",
+			3,
+			63,
+			0
+		],
+		[
+			"APPLY",
+			3,
+			63,
+			0
+		],
+		[
+			"ATTAC",
+			3,
+			63,
+			0
+		],
+		[
+			"STICK",
+			3,
+			63,
+			0
+		],
+		[
+			"WEAR",
+			3,
+			64,
+			0
+		],
+		[
+			"TICKL",
+			3,
+			66,
+			0
+		],
+		[
+			"HUG",
+			3,
+			67,
+			0
+		],
+		[
+			"TOUCH",
+			3,
+			68,
+			0
+		],
+		[
+			"FEEL",
+			3,
+			68,
+			0
+		],
+		[
+			"INFO",
+			3,
+			69,
+			0
+		],
+		[
+			"INFOR",
+			3,
+			69,
+			0
+		],
+		[
+			"DESCR",
+			3,
+			69,
+			0
+		],
+		[
+			"LISTE",
+			3,
+			70,
+			0
+		],
+		[
+			"REMOV",
+			3,
+			71,
+			0
+		],
+		[
+			"MAKE",
+			3,
+			72,
+			0
+		],
+		[
+			"SING",
+			3,
+			73,
+			0
+		],
+		[
+			"CUT",
+			3,
+			74,
+			0
+		],
+		[
+			"CARVE",
+			3,
+			74,
+			0
+		],
+		[
+			"SLICE",
+			3,
+			74,
+			0
+		],
+		[
+			"",
+			3,
+			77,
+			0
+		],
+		[
+			"STORE",
+			3,
+			78,
+			0
+		],
+		[
+			"SMOKE",
+			3,
+			79,
+			0
+		],
+		[
+			"SEARC",
+			3,
+			80,
+			0
+		],
+		[
+			"FRISK",
+			3,
+			80,
+			0
+		],
+		[
+			"DANCE",
+			3,
+			81,
+			0
+		],
+		[
+			"CAPTU",
+			3,
+			82,
+			0
+		],
+		[
+			"CATCH",
+			3,
+			82,
+			0
+		],
+		[
+			"SNARE",
+			3,
+			82,
+			0
+		],
+		[
+			"SMELL",
+			3,
+			83,
+			0
+		],
+		[
+			"ANSWE",
+			3,
+			84,
+			0
+		],
+		[
+			"DIAL",
+			3,
+			85,
+			0
+		],
+		[
+			"CALL",
+			3,
+			85,
+			0
+		],
+		[
+			"LIFT",
+			3,
+			86,
+			0
+		],
+		[
+			"ORDER",
+			3,
+			87,
+			0
+		],
+		[
+			"PICK",
+			3,
+			88,
+			0
+		],
+		[
+			"STEAL",
+			3,
+			89,
+			0
+		],
+		[
+			"LOAD",
+			3,
+			90,
+			0
+		],
+		[
+			"SLING",
+			3,
+			91,
+			0
+		],
+		[
+			"SHAKE",
+			3,
+			92,
+			0
+		],
+		[
+			"LIGHT",
+			3,
+			93,
+			0
+		],
+		[
+			"SHOW",
+			3,
+			94,
+			0
+		],
+		[
+			"FACE",
+			3,
+			95,
+			0
+		],
+		[
+			"WAIT",
+			3,
+			96,
+			0
+		],
+		[
+			"RELEA",
+			3,
+			97,
+			0
+		],
+		[
+			"FREE",
+			3,
+			97,
+			0
+		],
+		[
+			"KNOCK",
+			3,
+			98,
+			0
+		],
+		[
+			"TEXT",
+			3,
+			100,
+			0
+		],
+		[
+			"PIC",
+			3,
+			101,
+			0
+		],
+		[
+			"VAULT",
+			3,
+			102,
+			0
+		],
+		[
+			"FIX",
+			3,
+			104,
+			0
+		],
+		[
+			"REPAI",
+			3,
+			104,
+			0
+		],
+		[
+			"DROPA",
+			3,
+			106,
+			0
+		],
+		[
+			"JUMP",
+			3,
+			107,
+			0
+		],
+		[
+			"GLUE",
+			3,
+			108,
+			0
+		],
+		[
+			"TIE",
+			3,
+			109,
+			0
+		],
+		[
+			"YES",
+			3,
+			116,
+			0
+		],
+		[
+			"NO",
+			3,
+			117,
+			0
+		],
+		[
+			"WAKE",
+			3,
+			119,
+			0
+		],
+		[
+			"AWAKE",
+			3,
+			119,
+			0
+		],
+		[
+			"ALL",
+			3,
+			120,
+			0
+		],
+		[
+			"EVERY",
+			3,
+			120,
+			0
+		],
+		[
+			"MIXED",
+			3,
+			121,
+			0
+		],
+		[
+			"",
+			3,
+			153,
+			0
+		],
+		[
+			"EXAMI",
+			3,
+			1,
+			0
+		],
+		[
+			"L",
+			3,
+			1,
+			0
+		],
+		[
+			"INV",
+			3,
+			3,
+			0
+		],
+		[
+			"I",
+			3,
+			3,
+			0
+		],
+		[
+			"TAKE",
+			3,
+			5,
+			0
+		],
+		[
+			"GRAB",
+			3,
+			5,
+			0
+		],
+		[
+			"PICKU",
+			3,
+			5,
+			0
+		],
+		[
+			"APOLO",
+			3,
+			8,
+			0
+		],
+		[
+			"TOSS",
+			3,
+			9,
+			0
+		],
+		[
+			"YELL",
+			3,
+			11,
+			0
+		],
+		[
+			"CHANT",
+			3,
+			11,
+			0
+		],
+		[
+			"HOLLE",
+			3,
+			11,
+			0
+		],
+		[
+			"SHOUT",
+			3,
+			11,
+			0
+		],
+		[
+			"DESTR",
+			3,
+			16,
+			0
+		],
+		[
+			"SMASH",
+			3,
+			16,
+			0
+		],
+		[
+			"UNLIG",
+			3,
+			19,
+			0
+		],
+		[
+			"EXTIN",
+			3,
+			19,
+			0
+		],
+		[
+			"IN",
+			3,
+			21,
+			0
+		],
+		[
+			"OUT",
+			3,
+			22,
+			0
+		],
+		[
+			"POUR",
+			3,
+			39,
+			0
+		],
+		[
+			"BEEHI",
+			4,
+			1,
+			0
+		],
+		[
+			"HIVE",
+			4,
+			1,
+			0
+		],
+		[
+			"NEST",
+			4,
+			2,
+			0
+		],
+		[
+			"EGG",
+			4,
+			3,
+			0
+		],
+		[
+			"BALL",
+			4,
+			3,
+			0
+		],
+		[
+			"WATCH",
+			4,
+			4,
+			0
+		],
+		[
+			"POLE",
+			4,
+			5,
+			0
+		],
+		[
+			"STRIN",
+			4,
+			6,
+			0
+		],
+		[
+			"PIN",
+			4,
+			7,
+			0
+		],
+		[
+			"WORM",
+			4,
+			8,
+			0
+		],
+		[
+			"SIGN",
+			4,
+			9,
+			0
+		],
+		[
+			"BASKE",
+			4,
+			10,
+			0
+		],
+		[
+			"APPLE",
+			4,
+			11,
+			0
+		],
+		[
+			"FISH",
+			4,
+			12,
+			0
+		],
+		[
+			"NO-DO",
+			4,
+			13,
+			0
+		],
+		[
+			"NODOZ",
+			4,
+			13,
+			0
+		],
+		[
+			"COMB",
+			4,
+			14,
+			0
+		],
+		[
+			"BUG",
+			4,
+			15,
+			0
+		],
+		[
+			"INSEC",
+			4,
+			15,
+			0
+		],
+		[
+			"SALT",
+			4,
+			16,
+			0
+		],
+		[
+			"HONEY",
+			4,
+			17,
+			0
+		],
+		[
+			"LETTE",
+			4,
+			18,
+			0
+		],
+		[
+			"",
+			4,
+			19,
+			0
+		],
+		[
+			"PACKE",
+			4,
+			20,
+			0
+		],
+		[
+			"NOTE",
+			4,
+			21,
+			0
+		],
+		[
+			"MINT",
+			4,
+			22,
+			0
+		],
+		[
+			"KEY",
+			4,
+			23,
+			0
+		],
+		[
+			"FISHE",
+			4,
+			24,
+			0
+		],
+		[
+			"CARD",
+			4,
+			25,
+			0
+		],
+		[
+			"INVIT",
+			4,
+			25,
+			0
+		],
+		[
+			"TREE",
+			5,
+			1,
+			1
+		],
+		[
+			"TREE",
+			5,
+			2,
+			2
+		],
+		[
+			"BRANC",
+			5,
+			3,
+			2
+		],
+		[
+			"LIMB",
+			5,
+			3,
+			2
+		],
+		[
+			"TREE",
+			5,
+			4,
+			3
+		],
+		[
+			"BRANC",
+			5,
+			5,
+			3
+		],
+		[
+			"LIMB",
+			5,
+			5,
+			3
+		],
+		[
+			"BIRD",
+			5,
+			6,
+			3
+		],
+		[
+			"EAGLE",
+			5,
+			6,
+			3
+		],
+		[
+			"TAIL",
+			5,
+			6,
+			3
+		],
+		[
+			"POND",
+			5,
+			7,
+			4
+		],
+		[
+			"WATER",
+			5,
+			7,
+			4
+		],
+		[
+			"LILY",
+			5,
+			8,
+			4
+		],
+		[
+			"PAD",
+			5,
+			8,
+			4
+		],
+		[
+			"RIP",
+			5,
+			9,
+			5
+		],
+		[
+			"MAN",
+			5,
+			9,
+			5
+		],
+		[
+			"HATTE",
+			5,
+			10,
+			44
+		],
+		[
+			"MAD",
+			5,
+			10,
+			44
+		],
+		[
+			"GOLDI",
+			5,
+			11,
+			6
+		],
+		[
+			"GIRL",
+			5,
+			11,
+			6
+		],
+		[
+			"HOUSE",
+			5,
+			12,
+			6
+		],
+		[
+			"PAPA",
+			5,
+			13,
+			7
+		],
+		[
+			"BEAR",
+			5,
+			13,
+			7
+		],
+		[
+			"BEARS",
+			5,
+			13,
+			7
+		],
+		[
+			"MAMA",
+			5,
+			14,
+			7
+		],
+		[
+			"PORRI",
+			5,
+			15,
+			7
+		],
+		[
+			"TABLE",
+			5,
+			16,
+			7
+		],
+		[
+			"DOOR",
+			5,
+			17,
+			7
+		],
+		[
+			"BABY",
+			5,
+			18,
+			8
+		],
+		[
+			"BEAR",
+			5,
+			18,
+			8
+		],
+		[
+			"CRIB",
+			5,
+			19,
+			8
+		],
+		[
+			"BED",
+			5,
+			19,
+			8
+		],
+		[
+			"BARS",
+			5,
+			19,
+			8
+		],
+		[
+			"DIAPE",
+			5,
+			20,
+			8
+		],
+		[
+			"PIG",
+			5,
+			21,
+			9
+		],
+		[
+			"CLUB",
+			5,
+			22,
+			9
+		],
+		[
+			"GOLF",
+			5,
+			22,
+			9
+		],
+		[
+			"GOLFC",
+			5,
+			22,
+			9
+		],
+		[
+			"TEE",
+			5,
+			23,
+			9
+		],
+		[
+			"HOUSE",
+			5,
+			24,
+			9
+		],
+		[
+			"VANE",
+			5,
+			25,
+			9
+		],
+		[
+			"WEATH",
+			5,
+			25,
+			9
+		],
+		[
+			"HOLE",
+			5,
+			26,
+			1
+		],
+		[
+			"KNOTH",
+			5,
+			26,
+			1
+		],
+		[
+			"HOLE",
+			5,
+			27,
+			10
+		],
+		[
+			"RED",
+			5,
+			28,
+			11
+		],
+		[
+			"GIRL",
+			5,
+			28,
+			11
+		],
+		[
+			"WOLF",
+			5,
+			29,
+			11
+		],
+		[
+			"GRAMM",
+			5,
+			30,
+			12
+		],
+		[
+			"LADY",
+			5,
+			30,
+			12
+		],
+		[
+			"FROG",
+			5,
+			31,
+			0
+		],
+		[
+			"BRANC",
+			5,
+			32,
+			21
+		],
+		[
+			"LIMB",
+			5,
+			32,
+			21
+		],
+		[
+			"ME",
+			5,
+			33,
+			0
+		],
+		[
+			"SELF",
+			5,
+			33,
+			0
+		],
+		[
+			"MYSEL",
+			5,
+			33,
+			0
+		],
+		[
+			"PRINC",
+			5,
+			34,
+			0
+		],
+		[
+			"CRACK",
+			5,
+			35,
+			17
+		],
+		[
+			"CRACK",
+			5,
+			36,
+			30
+		],
+		[
+			"WALL",
+			5,
+			37,
+			22
+		],
+		[
+			"ETCHI",
+			5,
+			37,
+			22
+		],
+		[
+			"KING",
+			5,
+			38,
+			44
+		],
+		[
+			"CRACK",
+			5,
+			39,
+			40
+		],
+		[
+			"BRAMB",
+			5,
+			40,
+			41
+		],
+		[
+			"BUSH",
+			5,
+			40,
+			41
+		],
+		[
+			"RABBI",
+			5,
+			41,
+			10
+		],
+		[
+			"DOOR",
+			5,
+			42,
+			44
+		],
+		[
+			"BEAUT",
+			5,
+			43,
+			50
+		],
+		[
+			"GIRL",
+			5,
+			43,
+			50
+		],
+		[
+			"SLEEP",
+			5,
+			43,
+			50
+		],
+		[
+			"HOUSE",
+			5,
+			44,
+			43
+		],
+		[
+			"DOOR",
+			5,
+			44,
+			43
+		],
+		[
+			"PAD",
+			5,
+			44,
+			43
+		],
+		[
+			"BEGGA",
+			5,
+			45,
+			45
+		],
+		[
+			"MAN",
+			5,
+			45,
+			45
+		],
+		[
+			"HATTE",
+			5,
+			46,
+			43
+		],
+		[
+			"MAN",
+			5,
+			46,
+			43
+		],
+		[
+			"MADHA",
+			5,
+			46,
+			43
+		],
+		[
+			"MAD",
+			5,
+			46,
+			43
+		],
+		[
+			"FENCE",
+			5,
+			47,
+			42
+		],
+		[
+			"QUEEN",
+			5,
+			48,
+			44
+		],
+		[
+			"LADY",
+			5,
+			48,
+			44
+		],
+		[
+			"BITCH",
+			5,
+			48,
+			44
+		],
+		[
+			"CANDL",
+			5,
+			49,
+			44
+		],
+		[
+			"MINTS",
+			5,
+			50,
+			44
+		],
+		[
+			"CANDY",
+			5,
+			50,
+			44
+		],
+		[
+			"TEA",
+			5,
+			51,
+			44
+		],
+		[
+			"CUP",
+			5,
+			51,
+			44
+		],
+		[
+			"TEACU",
+			5,
+			51,
+			44
+		]
+	],
+	"names": [
+		[
+			"OBJ 0."
+		],
+		[
+			"BEEHIVE.",
+			"BEEHIVE."
+		],
+		[
+			"NEST."
+		],
+		[
+			"EGG."
+		],
+		[
+			"WATCH.",
+			"<WATCH>."
+		],
+		[
+			"POLE."
+		],
+		[
+			"STRING.",
+			"STRING ON POLE."
+		],
+		[
+			"PIN.",
+			"PIN ON STRING."
+		],
+		[
+			"WORM.",
+			"WORM ON PIN."
+		],
+		[
+			"SIGN.",
+			"SIGN.",
+			"SIGN.",
+			"SIGN."
+		],
+		[
+			"BASKET."
+		],
+		[
+			"APPLE.",
+			"APPLE."
+		],
+		[
+			null,
+			"FISH."
+		],
+		[
+			"NO-DOZ."
+		],
+		[
+			"COMB."
+		],
+		[
+			"BUG."
+		],
+		[
+			"SALT.",
+			null
+		],
+		[
+			null,
+			"HONEY.",
+			"HONEY ON LETTER."
+		],
+		[
+			"LETTER.",
+			"LETTER ON SIGN."
+		],
+		[
+			"DIAPER."
+		],
+		[
+			"PACKET."
+		],
+		[
+			"NOTE."
+		],
+		[
+			"MINT."
+		],
+		[
+			"KEY.",
+			"KEY.",
+			"KEY."
+		],
+		[
+			"FISH."
+		],
+		[
+			"CARD."
+		],
+		[
+			"O26."
+		],
+		[
+			"O27."
+		],
+		[
+			"O28."
+		],
+		[
+			"O29."
+		],
+		[
+			"O30"
+		],
+		[
+			"O31"
+		],
+		[
+			"O32."
+		],
+		[
+			"O33"
+		],
+		[
+			"O34"
+		],
+		[
+			"O35"
+		],
+		[
+			"O36"
+		],
+		[
+			"O37"
+		],
+		[
+			"O38."
+		],
+		[
+			"O39."
+		],
+		[
+			"O40"
+		],
+		[
+			"O41."
+		],
+		[
+			"O42."
+		],
+		[
+			"O43."
+		],
+		[
+			"O44"
+		],
+		[
+			"O45"
+		],
+		[],
+		[],
+		[],
+		[
+			"BIG TREE."
+		],
+		[],
+		[
+			"BRANCH."
+		],
+		[],
+		[],
+		[
+			"BIRD.",
+			"BIRD WITH SALTED TAIL."
+		],
+		[],
+		[],
+		[
+			"RIP VAN WINKLE.",
+			"RIP VAN WINKLE."
+		],
+		[],
+		[
+			"GOLDILOCKS."
+		],
+		[],
+		[
+			"PAPA BEAR."
+		],
+		[
+			"MAMA BEAR."
+		],
+		[
+			"PORRIDGE.",
+			"SALTY PORRIDGE."
+		],
+		[],
+		[],
+		[
+			"BABY BEAR.",
+			"SLEEPING BABY BEAR.",
+			"SLEEPING BABY BEAR."
+		],
+		[],
+		[
+			"DIAPER."
+		],
+		[
+			"PIG."
+		],
+		[],
+		[],
+		[
+			"HOUSE IN DISTANCE."
+		],
+		[],
+		[],
+		[
+			"HOLE."
+		],
+		[
+			"RED RIDING HOOD."
+		],
+		[
+			"WOLF."
+		],
+		[
+			"GRAMMA."
+		],
+		[
+			"FROG.",
+			"FROG.",
+			null
+		],
+		[
+			"BRANCH."
+		],
+		[],
+		[
+			"PRINCE.",
+			null
+		],
+		[
+			"CRACK TO EAST."
+		],
+		[
+			"CRACK TO WEST."
+		],
+		[
+			"ETCHINGS ON WALL."
+		],
+		[],
+		[
+			"CRACK TO WEST."
+		],
+		[
+			"BRAMBLE BUSH."
+		],
+		[
+			"WHITE RABBIT."
+		],
+		[],
+		[
+			"SLEEPING BEAUTY."
+		],
+		[],
+		[
+			"BLIND BEGGAR."
+		],
+		[
+			"MAD HATTER."
+		],
+		[
+			"FENCE."
+		],
+		[
+			"QUEEN."
+		],
+		[
+			"CANDLE."
+		],
+		[
+			"MINTS."
+		],
+		[
+			"TEA."
+		]
+	],
+	"objects": [
+		[
+			254,
+			0,
+			204,
+			0
+		],
+		[
+			2,
+			0,
+			0,
+			0
+		],
+		[
+			2,
+			0,
+			0,
+			0
+		],
+		[
+			2,
+			0,
+			0,
+			0
+		],
+		[
+			255,
+			1,
+			1,
+			0
+		],
+		[
+			10,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			9,
+			0,
+			0,
+			0
+		],
+		[
+			11,
+			0,
+			1,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			12,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			17,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			30
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			30
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			0,
+			0,
+			0,
+			0
+		],
+		[
+			17,
+			115,
+			176,
+			131
+		],
+		[
+			0,
+			0,
+			0,
+			0
+		],
+		[
+			1,
+			0,
+			0,
+			0
+		],
+		[
+			2,
+			0,
+			0,
+			0
+		],
+		[
+			2,
+			0,
+			0,
+			0
+		],
+		[
+			3,
+			0,
+			0,
+			0
+		],
+		[
+			3,
+			0,
+			0,
+			0
+		],
+		[
+			3,
+			0,
+			0,
+			0
+		],
+		[
+			4,
+			0,
+			0,
+			0
+		],
+		[
+			4,
+			0,
+			0,
+			0
+		],
+		[
+			5,
+			0,
+			0,
+			0
+		],
+		[
+			44,
+			0,
+			0,
+			0
+		],
+		[
+			6,
+			0,
+			0,
+			0
+		],
+		[
+			6,
+			0,
+			0,
+			0
+		],
+		[
+			7,
+			0,
+			0,
+			0
+		],
+		[
+			7,
+			0,
+			0,
+			0
+		],
+		[
+			7,
+			0,
+			0,
+			0
+		],
+		[
+			7,
+			0,
+			0,
+			0
+		],
+		[
+			7,
+			0,
+			0,
+			0
+		],
+		[
+			8,
+			0,
+			0,
+			0
+		],
+		[
+			8,
+			0,
+			0,
+			0
+		],
+		[
+			8,
+			0,
+			0,
+			0
+		],
+		[
+			9,
+			0,
+			0,
+			0
+		],
+		[
+			9,
+			0,
+			0,
+			0
+		],
+		[
+			9,
+			0,
+			0,
+			0
+		],
+		[
+			9,
+			0,
+			0,
+			0
+		],
+		[
+			9,
+			0,
+			0,
+			0
+		],
+		[
+			1,
+			0,
+			0,
+			0
+		],
+		[
+			10,
+			0,
+			0,
+			0
+		],
+		[
+			11,
+			0,
+			0,
+			0
+		],
+		[
+			11,
+			0,
+			0,
+			0
+		],
+		[
+			12,
+			0,
+			0,
+			0
+		],
+		[
+			4,
+			0,
+			0,
+			0
+		],
+		[
+			21,
+			0,
+			0,
+			0
+		],
+		[
+			1,
+			0,
+			0,
+			0
+		],
+		[
+			30,
+			0,
+			0,
+			0
+		],
+		[
+			17,
+			0,
+			0,
+			0
+		],
+		[
+			30,
+			0,
+			0,
+			0
+		],
+		[
+			22,
+			0,
+			0,
+			0
+		],
+		[
+			44,
+			0,
+			0,
+			0
+		],
+		[
+			40,
+			0,
+			0,
+			0
+		],
+		[
+			41,
+			0,
+			0,
+			0
+		],
+		[
+			10,
+			0,
+			0,
+			0
+		],
+		[
+			254,
+			0,
+			0,
+			0
+		],
+		[
+			50,
+			0,
+			0,
+			0
+		],
+		[
+			43,
+			0,
+			0,
+			0
+		],
+		[
+			45,
+			0,
+			0,
+			0
+		],
+		[
+			43,
+			0,
+			0,
+			0
+		],
+		[
+			42,
+			0,
+			0,
+			0
+		],
+		[
+			44,
+			0,
+			0,
+			0
+		],
+		[
+			44,
+			0,
+			0,
+			0
+		],
+		[
+			44,
+			0,
+			0,
+			0
+		],
+		[
+			44,
+			0,
+			0,
+			0
+		]
+	]
+}

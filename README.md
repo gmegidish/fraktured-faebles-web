@@ -1,0 +1,30 @@
+# Fraktured Faebles
+
+A native HTML + JavaScript rewrite of the 1985 Apple II adventure by Dale Johnson and Rick Incrocci.
+
+- **Play:** open `web/index.html` in a browser. No server or build step.
+- **Extract:** `npm run extract` reads the two `.do` disk images next to this file and writes `web/data.js`
+  (used by the game) and `extracted/` (PNG pictures, objects, animation frames and `texts.json`).
+- **Test:** `npm test` plays the walkthrough and random games on both the original 6502 program and the
+  rewrite, and checks that text, world state and picture pixels are identical after every turn.
+  `FUZZ_GAMES=500 FUZZ_SEED=7 npm test` goes further.
+
+| File | Contents |
+|---|---|
+| `web/rules.js` | Puzzles: what each verb does to each thing |
+| `web/game.js` | Parser, clock, rooms, turn loop, saved games (no DOM) |
+| `web/graphics.js` | Picture unpacking, item drawing, Apple II colours (no DOM) |
+| `web/ui.js` | The page: canvas, transcript, sound, idle animations |
+| `web/world.js` | Names for the original's numeric ids |
+| `tools/` | Disk image reader and resource extractor |
+| `tests/` | 6502 interpreter and side-by-side comparison |
+
+## Differences from the original
+
+- Saved games live in the browser, not on the disk.
+- When its free-running counter was exactly `$80` the original printed garbage instead of a refusal. Fixed.
+- A blown-out candle was listed as a garbled second "MINTS". It is no longer listed.
+- A disabled debug command (`L?` / `O?`) that could not be typed, and unused darkness and death code, are left out.
+- Screen wipes and the pirate group's screens are not reproduced.
+
+The game and its artwork are still under copyright; get permission before publishing them.
