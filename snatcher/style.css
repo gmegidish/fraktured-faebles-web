@@ -1,7 +1,6 @@
 :root {
 	color-scheme: dark;
-	--page: #07090d;
-	--line: #2d4a63;
+	--page: #000;
 	--ink: #fff;
 }
 
@@ -32,9 +31,6 @@ main {
 #monitor {
 	width: min(100%, (100dvh - 18rem) * 1.75);
 	margin: 0 auto;
-	border: 2px solid var(--line);
-	padding: 4px;
-	background: #000;
 }
 
 canvas {
@@ -50,12 +46,10 @@ canvas.still {
 	object-fit: contain;
 }
 
-/* One box under the picture: it shows either the story or the commands. */
+/* One area under the picture: it shows either the story or the commands. */
 #panel {
 	min-height: 0;
-	border: 2px solid var(--line);
-	padding: 12px 14px;
-	background: #000;
+	padding: 12px 0;
 }
 
 #dialogue,
@@ -113,6 +107,11 @@ canvas.still {
 	min-height: 0;
 	max-width: 40ch;
 	overflow-y: auto;
+}
+
+#text.credits {
+	max-width: none;
+	text-align: center;
 }
 
 #text span {

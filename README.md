@@ -23,7 +23,7 @@ A native HTML + JavaScript rewrite of the 1985 Apple II adventure by Dale Johnso
 
 ## Differences from the original
 
-- Saved games live in the browser, not on the disk.
+- Saved games live in the browser, not on the disk. The menu edition has none.
 - When its free-running counter was exactly `$80` the original printed garbage instead of a refusal. Fixed.
 - A blown-out candle was listed as a garbled second "MINTS". It is no longer listed.
 - A disabled debug command (`L?` / `O?`) that could not be typed, and unused darkness and death code, are left out.

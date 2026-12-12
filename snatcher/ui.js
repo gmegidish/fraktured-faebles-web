@@ -4,8 +4,6 @@
 (() => {
 	const { Game, GameData, Graphics, Menu } = globalThis;
 
-	const SAVE_KEY = 'fraktured-faebles-menu-save-';
-	const SLOTS = ['1', '2', '3', '4', '5', '6', '7'];
 	const CHARACTERS_PER_TICK = 2;
 	const TICK_MS = 25;
 	const DELAY_UNIT_MS = 4.5;
@@ -32,39 +30,10 @@
 	let pages = []; // story still to read; the first one is on screen
 	let afterStory = null;
 	let audio = null;
-	let isSoundOn = true;
 	let path = []; // open branches, outermost first
 	let lastVerb = null; // where the cursor returns after a turn
 
-	// ---- Saved games: the engine's own text plus what the player has learned ----
-
-	const storage = {
-		read(slot) {
-			try {
-				return localStorage.getItem(SAVE_KEY + slot);
-			} catch {
-				return null; // storage blocked by the browser
-			}
-		},
-		write(slot, text) {
-			try {
-				localStorage.setItem(SAVE_KEY + slot, text);
-				return true;
-			} catch {
-				return false; // blocked or full; the game says so
-			}
-		},
-	};
-
-	const engineStorage = {
-		read: (slot) => {
-			const saved = storage.read(slot);
-			return saved === null ? null : JSON.parse(saved).game;
-		},
-		write: (slot, game) => storage.write(slot, JSON.stringify({ game, knowledge: menu.knowledge })),
-	};
-
-	const game = new Game(engineStorage, () => Math.floor(Math.random() * 256));
+	const game = new Game(null, () => Math.floor(Math.random() * 256));
 	const menu = new Menu(game);
 
 	// ---- Picture ----
@@ -132,7 +101,7 @@
 	}
 
 	function playSounds(sounds) {
-		if (!isSoundOn || sounds.length === 0) {
+		if (sounds.length === 0) {
 			return;
 		}
 		audio ??= new AudioContext();
@@ -232,38 +201,7 @@
 
 	// ---- Menus ----
 
-	function systemMenu() {
-		const used = SLOTS.filter((slot) => storage.read(slot) !== null);
-		const saves = SLOTS.map((slot) => ({
-			label: `SLOT ${slot}${used.includes(slot) ? ' (REPLACE)' : ''}`,
-			run: () => {
-				game.type('SAVE GAME');
-				tell(`SAVE ${slot}`, game.type(slot));
-			},
-		}));
-		const loads = used.map((slot) => ({ label: `SLOT ${slot}`, run: () => load(slot) }));
-		return {
-			label: 'SYSTEM',
-			children: [
-				{ label: 'SAVE', children: saves },
-				...(loads.length > 0 ? [{ label: 'LOAD', children: loads }] : []),
-				{ label: isSoundOn ? 'SOUND OFF' : 'SOUND ON', run: () => {
-					isSoundOn = !isSoundOn;
-				} },
-				{ label: 'NEW GAME', children: [{ label: 'YES, START OVER', run: () => location.reload() }] },
-			],
-		};
-	}
-
-	function load(slot) {
-		const { knowledge } = JSON.parse(storage.read(slot));
-		game.type('RESTORE GAME');
-		const reply = game.type(slot);
-		menu.knowledge = knowledge;
-		tell(`LOAD ${slot}`, `${reply}\n${GameData.rooms[game.room].description}`);
-	}
-
-	const openOptions = () => path.at(-1)?.children ?? (game.isBetweenTurns ? menu.build() : [...menu.build(), systemMenu()]);
+	const openOptions = () => path.at(-1)?.children ?? menu.build();
 
 	/** Inventory choices bring their own wording; the others read as they were picked: TAKE + KEY. */
 	const sentence = (choices) => choices.at(-1)?.title ?? choices.map(({ label }) => label).join(' ');
@@ -305,20 +243,12 @@
 			return;
 		}
 		lastVerb = path[0]?.label;
-		if (option.run) {
-			option.run();
-		} else {
-			const action = sentence([...path, option]);
-			tell(action, menu.choose(option));
-			if (option.refusal === undefined) {
-				playSounds(game.sounds);
-			}
+		tell(sentence([...path, option]), menu.choose(option));
+		if (option.refusal === undefined) {
+			playSounds(game.sounds);
 		}
 		path = [];
 		showRoom();
-		if (dialogue.hidden) {
-			showMenu();
-		}
 	}
 
 	function goBack() {
@@ -365,7 +295,7 @@
 
 	/**
 	 * The rule of Graphics.render as an SVG filter, so that it works on ordinary page text: a dot with a lit
-	 * neighbour is white; a lone dot, or a gap between two dots, is violet or green depending on its column.
+	 * neighbour is white; a lone dot, or a gap between two dots, is blue or orange depending on its column.
 	 */
 	function fringeFilter(dot) {
 		return `<filter id="fringe-${dot}" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
@@ -378,13 +308,13 @@
 			<feComposite in="lit" in2="near" operator="out" result="lone"/>
 			<feComposite in="left" in2="right" operator="in"/>
 			<feComposite in2="lit" operator="out" result="gap"/>
-			<feFlood flood-color="rgb(255 68 253)" x="0" y="0" width="${dot}" height="${dot}" result="violet"/>
-			<feFlood flood-color="rgb(20 245 60)" x="${dot}" y="0" width="${dot}" height="${dot}" result="green"/>
-			<feMerge x="0" y="0" width="${2 * dot}" height="${dot}"><feMergeNode in="violet"/><feMergeNode in="green"/></feMerge>
+			<feFlood flood-color="rgb(20 207 253)" x="0" y="0" width="${dot}" height="${dot}" result="even"/>
+			<feFlood flood-color="rgb(255 106 60)" x="${dot}" y="0" width="${dot}" height="${dot}" result="odd"/>
+			<feMerge x="0" y="0" width="${2 * dot}" height="${dot}"><feMergeNode in="even"/><feMergeNode in="odd"/></feMerge>
 			<feTile result="stripes"/>
-			<feFlood flood-color="rgb(20 245 60)" x="0" y="0" width="${dot}" height="${dot}" result="green2"/>
-			<feFlood flood-color="rgb(255 68 253)" x="${dot}" y="0" width="${dot}" height="${dot}" result="violet2"/>
-			<feMerge x="0" y="0" width="${2 * dot}" height="${dot}"><feMergeNode in="green2"/><feMergeNode in="violet2"/></feMerge>
+			<feFlood flood-color="rgb(255 106 60)" x="0" y="0" width="${dot}" height="${dot}" result="odd2"/>
+			<feFlood flood-color="rgb(20 207 253)" x="${dot}" y="0" width="${dot}" height="${dot}" result="even2"/>
+			<feMerge x="0" y="0" width="${2 * dot}" height="${dot}"><feMergeNode in="odd2"/><feMergeNode in="even2"/></feMerge>
 			<feTile result="gapStripes"/>
 			<feComposite in="stripes" in2="lone" operator="in" result="loneColour"/>
 			<feComposite in="gapStripes" in2="gap" operator="in" result="gapColour"/>
@@ -399,9 +329,14 @@
 	// The font decides how much text fits on a page.
 	document.fonts.load('24px Fraktured').then(() => {
 		showStill('title', 'Fraktured Faebles, a hi-rez adventure');
-		tell('', game.output, () => {
-			tell('', game.type(''));
-			showRoom();
+		textLine.classList.add('credits');
+		const [credits, prologue] = game.output.split(/(?=AN EVIL WITCH)/);
+		tell('', credits.replace(/^ +/gm, ''), () => {
+			textLine.classList.remove('credits');
+			tell('', prologue, () => {
+				tell('', game.type(''));
+				showRoom();
+			});
 		});
 	});
 })();

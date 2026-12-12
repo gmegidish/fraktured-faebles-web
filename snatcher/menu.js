@@ -104,15 +104,6 @@
 			this.noticed = [];
 		}
 
-		get knowledge() {
-			return { words: this.words, noticed: this.noticed };
-		}
-
-		set knowledge({ words, noticed }) {
-			this.words = words;
-			this.noticed = noticed;
-		}
-
 		/** Carries out a leaf and returns what the player reads. */
 		choose(leaf) {
 			if (leaf.refusal !== undefined) {
