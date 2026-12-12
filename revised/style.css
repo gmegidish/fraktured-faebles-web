@@ -21,7 +21,7 @@ main {
 	display: grid;
 	grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
 	gap: 0.6rem;
-	width: round(down, min(100vw, (100dvh - 20rem) * 1.75), 2px); /* whole pixels, or the fringes blur */
+	width: round(down, min(100vw, (100dvh - 20rem) * 1.75, 1420px), 2px); /* whole pixels, or the fringes blur */
 	min-width: min(100vw, 44rem);
 	height: 100dvh;
 	margin: 0 auto;
@@ -48,7 +48,7 @@ main {
 }
 
 #monitor {
-	width: min(100%, (100dvh - 20rem) * 1.75);
+	width: min(100%, (100dvh - 20rem) * 1.75, 1400px); /* at most 5 times the original 280 dots */
 	margin: 0 auto;
 }
 
