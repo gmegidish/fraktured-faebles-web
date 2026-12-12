@@ -5,11 +5,13 @@ A native HTML + JavaScript rewrite of the 1985 Apple II adventure by Dale Johnso
 - **Play:** open `web/index.html` in a browser. No server or build step.
 - **Menu edition (experiment):** open `snatcher/index.html`. Same engine, played with Snatcher-style menus.
   Its Apple II font is built by `python3 tools/font.py` (needs fontTools).
-- **Extract:** `npm run extract` reads the two `.do` disk images next to this file and writes `web/data.js`
+- **Extract:** `npm run extract` reads the two `.do` disk images (see below) and writes `web/data.js`
   (used by the game) and `extracted/` (PNG pictures, objects, animation frames and `texts.json`).
 - **Test:** `npm test` plays the walkthrough and random games on both the original 6502 program and the
   rewrite, and checks that text, world state and picture pixels are identical after every turn.
-  `FUZZ_GAMES=500 FUZZ_SEED=7 npm test` goes further.
+  `FUZZ_GAMES=500 FUZZ_SEED=7 npm test` goes further. Without the disk images these comparisons are skipped.
+- **Disk images:** not needed to play, so they are no longer kept here. To extract or compare again, get them back
+  from git with `git restore --source=78cff0a -- '*.do'`.
 
 | File | Contents |
 |---|---|

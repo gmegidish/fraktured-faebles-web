@@ -2,6 +2,7 @@
 // commands mixed in along the way, so that every part of the story gets explored off the rails.
 // FUZZ_GAMES and FUZZ_SEED override the defaults.
 import { test } from 'node:test';
+import { withoutDisks } from '../tools/disk.mjs';
 import { SideBySide } from './compare.mjs';
 import { MAGIC, WALKTHROUGH } from './walkthrough.mjs';
 
@@ -74,7 +75,7 @@ function play(games, command, random) {
 	}
 }
 
-test(`${GAMES} random games stay identical to the original (seed ${SEED})`, () => {
+test(`${GAMES} random games stay identical to the original (seed ${SEED})`, { skip: withoutDisks }, () => {
 	for (let index = 0; index < GAMES; index++) {
 		const random = createRandom(SEED * 100003 + index);
 		const games = new SideBySide({ checksPictures: random(10) === 0 });

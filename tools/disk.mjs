@@ -8,6 +8,9 @@ const SECTOR = 256;
 const SECTORS_PER_TRACK = 16;
 const BINARY = 4;
 
+/** Why tests against the original must be skipped, or false when the disk images are here. */
+export const withoutDisks = !readdirSync(ROOT).some((file) => file.endsWith('.do')) && 'needs the disk images, see README';
+
 export function readSide(side) {
 	const name = readdirSync(ROOT).find((file) => file.endsWith('.do') && file.includes(`(Side ${side})`));
 	if (!name) {

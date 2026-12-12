@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import '../web/graphics.js';
 import '../snatcher/transitions.js';
-import { binaryFiles, readSide } from '../tools/disk.mjs';
+import { binaryFiles, readSide, withoutDisks } from '../tools/disk.mjs';
 import { Cpu } from './cpu6502.mjs';
 
 const { Graphics, Transitions } = globalThis;
@@ -42,7 +42,7 @@ function runOnePass(cpu) {
 	} while (cpu.pc !== END_OF_PASS);
 }
 
-test('the dissolve matches the original program after every pass', () => {
+test('the dissolve matches the original program after every pass', { skip: withoutDisks }, () => {
 	const { address, data } = binaryFiles(readSide('A')).get('DISSOLVE');
 	const memory = new Uint8Array(0x10000);
 	const [shown, next] = [noise(1), noise(2)];
