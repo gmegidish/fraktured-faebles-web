@@ -2,7 +2,7 @@
 // ponytail: picture, animation and sound code is copied from web/ui.js so the experiment cannot
 // break the text version. Share it in one module if this edition stays.
 (() => {
-	const { Game, GameData, Graphics, Menu } = globalThis;
+	const { Game, GameData, Graphics, Menu, Transitions } = globalThis;
 
 	const CHARACTERS_PER_TICK = 2;
 	const TICK_MS = 25;
@@ -34,8 +34,10 @@
 	let screen = Graphics.createScreen();
 	let shownPicture = null;
 	let animationTimer = 0;
+	let transitionFrame = 0; // 0 when no transition is running
 	let typingTimer = 0;
-	let openingTimer = 0; // 0 once the game has begun
+	let openingTimer = 0;
+	let isOpening = true; // until a key is pressed
 	let pages = []; // story still to read; the first one is on screen
 	let afterStory = null;
 	let audio = null;
@@ -52,24 +54,47 @@
 		context.putImageData(image, 0, 0);
 	}
 
+	/** Replaces the screen little by little, then runs `done`. */
+	function change({ steps, ms, copy }, next, done) {
+		cancelAnimationFrame(transitionFrame);
+		clearTimeout(animationTimer);
+		const start = performance.now();
+		const duration = prefersStillness ? 1 : ms;
+		let step = 0;
+		const draw = (now) => {
+			const reached = Math.min(steps, steps * (now - start) / duration);
+			for (; step < reached; step++) {
+				copy(step, screen, next);
+			}
+			paint();
+			if (step < steps) {
+				transitionFrame = requestAnimationFrame(draw);
+				return;
+			}
+			transitionFrame = 0;
+			done();
+		};
+		transitionFrame = requestAnimationFrame(draw);
+	}
+
 	function showRoom() {
 		const picture = game.picture();
-		screen = Graphics.createScreen();
-		Graphics.unpack(Graphics.fromBase64(GameData.pictures[picture]), screen);
+		const next = Graphics.createScreen();
+		Graphics.unpack(Graphics.fromBase64(GameData.pictures[picture]), next);
 		for (const [id, state] of game.visibleItems()) {
-			(GameData.shapes[id]?.[state] ?? []).forEach((shape) => Graphics.drawShape(shape, screen));
+			(GameData.shapes[id]?.[state] ?? []).forEach((shape) => Graphics.drawShape(shape, next));
 		}
-		canvas.classList.remove('still');
 		canvas.setAttribute('aria-label', game.status().title);
-		paint();
-		if (picture !== shownPicture) {
-			shownPicture = picture;
-			animate(picture);
+		if (picture === shownPicture && transitionFrame === 0) {
+			screen = next;
+			paint();
+			return;
 		}
+		shownPicture = picture;
+		change(Transitions.sweep, next, () => animate(picture));
 	}
 
 	function animate(picture) {
-		clearTimeout(animationTimer);
 		const frames = GameData.animations[picture]?.map(Graphics.fromBase64);
 		if (!frames || prefersStillness) {
 			return;
@@ -86,13 +111,6 @@
 			}, rest * DELAY_UNIT_MS);
 		};
 		schedule();
-	}
-
-	function showStill(name, label) {
-		screen = Graphics.fromBase64(GameData.stills[name]);
-		canvas.classList.add('still');
-		canvas.setAttribute('aria-label', label);
-		paint();
 	}
 
 	// ---- Sound ----
@@ -278,7 +296,7 @@
 	}
 
 	document.addEventListener('keydown', (event) => {
-		if (openingTimer !== 0) {
+		if (isOpening) {
 			const isBrowserShortcut = event.metaKey || event.ctrlKey || event.altKey || /^F\d/.test(event.key);
 			if (!isBrowserShortcut && !event.repeat) {
 				event.preventDefault();
@@ -344,13 +362,18 @@
 	// ---- Opening ----
 
 	function showOpening(index) {
-		showStill(...OPENING[index]);
-		openingTimer = setTimeout(showOpening, OPENING_MS, (index + 1) % OPENING.length);
+		const [name, label] = OPENING[index];
+		canvas.setAttribute('aria-label', label);
+		change(Transitions.dissolve, Graphics.fromBase64(GameData.stills[name]), () => {
+			openingTimer = setTimeout(showOpening, OPENING_MS, (index + 1) % OPENING.length);
+		});
 	}
 
 	function begin() {
 		clearTimeout(openingTimer);
-		openingTimer = 0;
+		isOpening = false;
+		canvas.classList.remove('still');
+		screen = Graphics.createScreen();
 		const prologue = game.output.slice(game.output.indexOf('AN EVIL WITCH')); // the pictures gave the credits
 		const arrival = game.type('');
 		showRoom();
@@ -358,11 +381,15 @@
 	}
 
 	canvas.addEventListener('click', () => {
-		if (openingTimer !== 0) {
+		if (isOpening) {
 			begin();
 		}
 	});
 
 	// The font decides how much text fits on a page.
-	document.fonts.load('24px Fraktured').then(() => showOpening(0));
+	document.fonts.load('24px Fraktured').then(() => {
+		if (isOpening) {
+			showOpening(0);
+		}
+	});
 })();

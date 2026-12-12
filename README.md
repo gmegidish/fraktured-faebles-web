@@ -27,6 +27,7 @@ A native HTML + JavaScript rewrite of the 1985 Apple II adventure by Dale Johnso
 - When its free-running counter was exactly `$80` the original printed garbage instead of a refusal. Fixed.
 - A blown-out candle was listed as a garbled second "MINTS". It is no longer listed.
 - A disabled debug command (`L?` / `O?`) that could not be typed, and unused darkness and death code, are left out.
-- Screen wipes and the pirate group's screens are not reproduced.
+- The dissolve between title screens and the way rooms are drawn are reproduced only in the menu edition.
+- The pirate group's screens and the title's scrolling entrance are not reproduced.
 
 The game and its artwork are still under copyright; get permission before publishing them.
