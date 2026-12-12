@@ -2,8 +2,12 @@
 
 A native HTML + JavaScript rewrite of the 1985 Apple II adventure by Dale Johnson and Rick Incrocci.
 
-- **Play:** open `web/index.html` in a browser. No server or build step.
-- **Menu edition (experiment):** open `snatcher/index.html`. Same engine, played with Snatcher-style menus.
+**Play it in your browser:**
+[menu edition](https://gmegidish.github.io/fraktured-faebles-web/snatcher/) ·
+[text version](https://gmegidish.github.io/fraktured-faebles-web/web/)
+
+- **Text version:** `web/index.html`, played by typing commands as in 1985. No server or build step.
+- **Menu edition:** `snatcher/index.html`. Same engine, played with Snatcher-style menus.
   Its Apple II font is built by `python3 tools/font.py` (needs fontTools).
 - **Extract:** `npm run extract` reads the two `.do` disk images (see below) and writes `web/data.js`
   (used by the game) and `extracted/` (PNG pictures, objects, animation frames and `texts.json`).
@@ -22,6 +26,13 @@ A native HTML + JavaScript rewrite of the 1985 Apple II adventure by Dale Johnso
 | `web/world.js` | Names for the original's numeric ids |
 | `tools/` | Disk image reader and resource extractor |
 | `tests/` | 6502 interpreter and side-by-side comparison |
+
+## Graphics
+
+Every picture on the two floppies: title screens (with the pirate group's), rooms, animation frames and objects.
+**Spoilers:** this shows every room, the ending included.
+
+![All graphics from both floppies](extracted/all-graphics.png)
 
 ## Differences from the original
 
