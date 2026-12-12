@@ -405,7 +405,9 @@
 		isOpening = false;
 		canvas.classList.remove('still');
 		screen = Graphics.createScreen();
-		const prologue = game.output.slice(game.output.indexOf('AN EVIL WITCH')); // the pictures gave the credits
+		const prologue = game.output
+			.slice(game.output.indexOf('AN EVIL WITCH')) // the pictures gave the credits
+			.replace(/(\S)\n(?=\S)/g, '$1 '); // wrapped by hand, narrower than the other texts
 		const arrival = game.type('');
 		showRoom();
 		tell('', prologue, () => tell('', arrival));

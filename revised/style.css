@@ -103,6 +103,7 @@ canvas.still {
 #heading,
 #options button {
 	filter: url("#fringe-3");
+	will-change: transform; /* Safari misplaces the fringes, and loses the text, without a layer of its own */
 }
 
 #dialogue p {
