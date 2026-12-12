@@ -21,15 +21,34 @@ main {
 	display: grid;
 	grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
 	gap: 0.6rem;
-	width: round(down, min(100vw, (100dvh - 18rem) * 1.75), 2px); /* whole pixels, or the fringes blur */
+	width: round(down, min(100vw, (100dvh - 20rem) * 1.75), 2px); /* whole pixels, or the fringes blur */
 	min-width: min(100vw, 44rem);
 	height: 100dvh;
 	margin: 0 auto;
-	padding: 10px;
+	padding: 42px 10px 10px; /* the display button is above the picture */
+}
+
+#display {
+	position: fixed;
+	top: 12px;
+	right: 14px;
+	border: 0;
+	padding: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	font-size: 16px;
+	filter: url("#fringe-2");
+	cursor: pointer;
+}
+
+#display:focus-visible {
+	background: var(--ink);
+	color: #000;
 }
 
 #monitor {
-	width: min(100%, (100dvh - 18rem) * 1.75);
+	width: min(100%, (100dvh - 20rem) * 1.75);
 	margin: 0 auto;
 }
 
@@ -42,15 +61,9 @@ canvas {
 	image-rendering: pixelated;
 }
 
-/* Title and credits fill the window and cover the rest of the page. */
+/* Title and credits are taller: they use the rows that hold the text later on. */
 canvas.still {
-	position: fixed;
-	inset: 0;
-	z-index: 1;
-	height: 100%;
-	background: #000;
-	object-fit: contain;
-	object-position: center;
+	aspect-ratio: 280 / 192;
 }
 
 /* One area under the picture: it shows either the story or the commands. */
@@ -185,7 +198,7 @@ canvas.still {
 /* Inverse video. */
 #options button:focus {
 	outline: none;
-	background: #fff;
+	background: var(--ink);
 	color: #000;
 }
 
@@ -214,6 +227,10 @@ canvas.still {
 	#options button {
 		padding-block: 0.4rem;
 	}
+}
+
+.no-fringes :is(#display, #action, #text, #more, #heading, #options button) {
+	filter: none;
 }
 
 .visually-hidden {

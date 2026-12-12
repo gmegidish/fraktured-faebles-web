@@ -4,6 +4,13 @@
 (() => {
 	const { Game, GameData, Graphics, Menu, Transitions } = globalThis;
 
+	const DISPLAYS = [
+		{ label: 'COLOR', ink: '#fff', hasFringes: true },
+		{ label: 'COLOR (NO FRINGE)', ink: '#fff' },
+		{ label: 'MONOCHROME', ink: '#fff', isMonochrome: true },
+		{ label: 'GREEN', ink: '#3f6', isMonochrome: true },
+		{ label: 'AMBER', ink: '#ffb000', isMonochrome: true },
+	];
 	const CHARACTERS_PER_TICK = 2;
 	const TICK_MS = 25;
 	const OPENING_MS = 5000;
@@ -29,9 +36,11 @@
 	const spoken = document.getElementById('spoken');
 	const heading = document.getElementById('heading');
 	const list = document.getElementById('options');
+	const displayButton = document.getElementById('display');
 	const prefersStillness = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 	let screen = Graphics.createScreen();
+	let display = DISPLAYS[0];
 	let shownPicture = null;
 	let animationTimer = 0;
 	let transitionFrame = 0; // 0 when no transition is running
@@ -50,9 +59,24 @@
 	// ---- Picture ----
 
 	function paint() {
-		Graphics.render(screen, image.data);
+		Graphics.render(screen, image.data, display.isMonochrome, display.hasFringes ?? false);
 		context.putImageData(image, 0, 0);
+		// White takes the colour of the ink; everything else is black or, in colour, left as it is.
+		context.globalCompositeOperation = 'multiply';
+		context.fillStyle = display.ink;
+		context.fillRect(0, 0, Graphics.WIDTH, Graphics.HEIGHT);
 	}
+
+	function changeDisplay() {
+		display = DISPLAYS[(DISPLAYS.indexOf(display) + 1) % DISPLAYS.length];
+		displayButton.textContent = display.label;
+		document.body.classList.toggle('no-fringes', !display.hasFringes);
+		document.body.style.setProperty('--ink', display.ink);
+		paint();
+	}
+
+	displayButton.addEventListener('click', changeDisplay);
+	displayButton.addEventListener('mousedown', (event) => event.preventDefault()); // the menu keeps the cursor
 
 	/** Replaces the screen little by little, then runs `done`. */
 	function change({ steps, ms, copy }, next, done) {
@@ -296,8 +320,11 @@
 	}
 
 	document.addEventListener('keydown', (event) => {
+		if (event.target === displayButton && [' ', 'Enter'].includes(event.key)) {
+			return; // presses the button
+		}
 		if (isOpening) {
-			const isBrowserShortcut = event.metaKey || event.ctrlKey || event.altKey || /^F\d/.test(event.key);
+			const isBrowserShortcut = event.metaKey || event.ctrlKey || event.altKey || /^(F\d+|Tab|Shift)$/.test(event.key);
 			if (!isBrowserShortcut && !event.repeat) {
 				event.preventDefault();
 				begin();

@@ -78,27 +78,27 @@
 		}
 	}
 
-	/** Converts a screen to RGBA using the Apple II NTSC artifact colours (or plain white on black). */
-	function render(screen, rgba, monochrome = false) {
+	/**
+	 * Converts a screen to RGBA using the Apple II NTSC artifact colours (or plain white on black): a dot or a gap
+	 * that stands alone gets a colour. Without fringes it must also belong to a coloured area, so letters stay white.
+	 */
+	function render(screen, rgba, monochrome = false, hasFringes = true) {
+		const isLit = (x, y) => x >= 0 && x < WIDTH && ((screen[y * COLUMNS + Math.floor(x / 7)] >> (x % 7)) & 1) === 1;
+		const isAlone = (x, y, lit) => isLit(x, y) === lit && isLit(x - 1, y) !== lit && isLit(x + 1, y) !== lit;
+		const isBeside = (x, y, lit, distance) => isAlone(x - distance, y, lit) || isAlone(x + distance, y, lit);
+		const isSolid = (x, y, lit) => isBeside(x, y, lit, 2) || (!lit && isAlone(x - 1, y, true) && isAlone(x + 1, y, true));
+		const isShading = (x, y, lit) => isBeside(x, y, lit, 4) && (isBeside(x, y - 1, lit, 2) || isBeside(x, y + 1, lit, 2));
 		for (let y = 0; y < HEIGHT; y++) {
-			const row = y * COLUMNS;
-			const isLit = (x) => x >= 0 && x < WIDTH && ((screen[row + Math.floor(x / 7)] >> (x % 7)) & 1) === 1;
 			for (let x = 0; x < WIDTH; x++) {
-				const lit = isLit(x);
+				const lit = isLit(x, y);
 				let color = lit ? WHITE : BLACK;
-				if (!monochrome) {
-					const left = isLit(x - 1);
-					const right = isLit(x + 1);
-					const shifted = (screen[row + Math.floor(x / 7)] & PALETTE_BIT) !== 0;
-					const isIsolatedDot = lit && !left && !right;
-					const isGapBetweenDots = !lit && left && right;
-					if (isIsolatedDot || isGapBetweenDots) {
-						const isOddPhase = (x % 2 === 1) === lit;
-						if (isOddPhase) {
-							color = shifted ? ORANGE : GREEN;
-						} else {
-							color = shifted ? BLUE : VIOLET;
-						}
+				if (!monochrome && isAlone(x, y, lit) && (hasFringes || isSolid(x, y, lit) || isShading(x, y, lit))) {
+					const shifted = (screen[y * COLUMNS + Math.floor(x / 7)] & PALETTE_BIT) !== 0;
+					const isOddPhase = (x % 2 === 1) === lit;
+					if (isOddPhase) {
+						color = shifted ? ORANGE : GREEN;
+					} else {
+						color = shifted ? BLUE : VIOLET;
 					}
 				}
 				const offset = (y * WIDTH + x) * 4;
