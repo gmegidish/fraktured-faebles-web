@@ -1,6 +1,6 @@
 // Page for the menu edition: picture, and one box that shows either the typed-out story or the command menus.
-// ponytail: picture, animation and sound code is copied from web/ui.js so the experiment cannot
-// break the text version. Share it in one module if this edition stays.
+// ponytail: picture, animation and sound code is copied from text/ui.js so that changes here
+// cannot break the text version. Share it in one module if both keep changing.
 (() => {
 	const { Game, GameData, Graphics, Menu, Transitions } = globalThis;
 
@@ -108,7 +108,8 @@
 		for (const [id, state] of game.visibleItems()) {
 			(GameData.shapes[id]?.[state] ?? []).forEach((shape) => Graphics.drawShape(shape, next));
 		}
-		canvas.setAttribute('aria-label', game.status().title);
+		const { title, exitNames } = game.status();
+		canvas.setAttribute('aria-label', `${title}. Exits: ${exitNames}`);
 		if (picture === shownPicture && transitionFrame === 0) {
 			screen = next;
 			paint();
@@ -217,6 +218,7 @@
 	function typePage() {
 		let length = 0;
 		more.classList.add('typing');
+		more.setAttribute('aria-label', 'Show all of the text');
 		typingTimer = setInterval(() => {
 			length += CHARACTERS_PER_TICK;
 			reveal(length);
@@ -233,6 +235,7 @@
 	function finishTyping() {
 		clearInterval(typingTimer);
 		more.classList.remove('typing');
+		more.setAttribute('aria-label', 'Continue');
 		reveal(pages[0].length);
 	}
 
@@ -335,15 +338,16 @@
 		const menuKeys = {
 			ArrowDown: () => moveFocus(1),
 			ArrowUp: () => moveFocus(-1),
-			ArrowRight: () => document.activeElement.click(),
+			ArrowRight: () => list.contains(document.activeElement) && document.activeElement.click(),
 			ArrowLeft: closeMenu,
 			Escape: closeMenu,
 			Backspace: closeMenu,
 		};
 		const storyKeys = { Enter: readOn, ArrowDown: readOn, ArrowRight: readOn };
 		const action = (isReading ? storyKeys : menuKeys)[event.key];
-		const isHeldDown = event.repeat && (isReading || event.key === 'Enter'); // must not skip ahead
-		if (action || isHeldDown) {
+		const isMovingCursor = !isReading && ['ArrowDown', 'ArrowUp'].includes(event.key);
+		const isHeldDown = event.repeat && !isMovingCursor; // must not skip ahead
+		if (action || (isHeldDown && event.key === 'Enter')) {
 			event.preventDefault();
 		}
 		if (action && !isHeldDown) {

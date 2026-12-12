@@ -1,9 +1,10 @@
 // The Snatcher-style menus must offer everything needed to win, starting from a fresh game.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { newGame } from './game.mjs';
-import '../snatcher/menu.js';
+import { newGame, restoreGame, saveGame } from './game.mjs';
+import '../revised/menu.js';
 
+const { GameData, World } = globalThis;
 const PASSWORD = '<password>';
 
 // Each line is a path through the menus.
@@ -64,16 +65,32 @@ test('magic words are only offered once the player has read about them', () => {
 	assert.deepEqual(sayings(), ['"WENDI"', 'SOMETHING RUDE']);
 });
 
-test('every menu choice in every room is understood by the game', () => {
-	const menu = startMenu();
+test('every menu choice along the way is understood by the game', () => {
+	const slots = new Map();
+	const { game } = newGame(slots);
+	game.type('');
+	const menu = new globalThis.Menu(game);
 	const leaves = (options) => options.flatMap((option) => (option.children ? leaves(option.children) : [option]));
+	const tried = new Set();
 	for (const path of SOLUTION) {
-		for (const { label, commands, refusal } of leaves(menu.build())) {
-			assert.ok(refusal !== undefined || commands.length > 0, label);
-			assert.ok(!commands.some((command) => command.includes('undefined')), `${label}: ${commands}`);
+		saveGame(game);
+		for (const choice of leaves(menu.build()).filter(({ refusal }) => refusal === undefined)) {
+			const copy = newGame(slots).game;
+			copy.type('');
+			restoreGame(copy);
+			const description = `"${choice.commands}" in ${GameData.rooms[game.room].title}`;
+			for (const command of choice.commands) {
+				const isSpoken = command.startsWith('SAY '); // offered on purpose: the player has to choose
+				for (const word of isSpoken ? [] : command.split(' ')) {
+					assert.notEqual(copy.lookUp(word).type, World.WORD.UNKNOWN, `${word}: ${description}`);
+				}
+				copy.type(command);
+			}
+			tried.add(description);
 		}
 		choosePath(menu, path);
 	}
+	assert.ok(tried.size > 200, `only ${tried.size} different choices tried`);
 });
 
 test('the inventory offers only what suits the item right now', () => {

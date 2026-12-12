@@ -743,7 +743,6 @@ globalThis.Rules = (() => {
 		[VERB.ARACADARA]: { 0: calmTheBees },
 		[VERB.WENDI]: { 0: sayWendi },
 		[VERB.PASSWORD]: { 0: sayPassword },
-		[VERB.SORRY]: { 0: 0x04 }, // NOTHING HAPPENS.
 		[VERB.PRAY]: { 0: 0x67 }, // AMEN!
 		[VERB.MOVE]: { [THING.BABY_BEAR]: moveBaby },
 		[VERB.TURN]: { [THING.KEY]: turnKey, [THING.BABY_BEAR]: moveBaby },

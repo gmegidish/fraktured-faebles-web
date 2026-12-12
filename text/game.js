@@ -22,6 +22,18 @@
 
 	const contains = (list, value) => list.includes(value);
 
+	/** Returns {visited, state}, or null when the slot is empty, damaged or from another version. */
+	function decodeSave(text) {
+		try {
+			const { version, visited, state } = JSON.parse(text);
+			const isUsable = version === SAVE_VERSION && Array.isArray(visited) && Array.isArray(state.things)
+				&& GameData.rooms[state.room] !== undefined;
+			return isUsable ? { visited, state } : null;
+		} catch {
+			return null;
+		}
+	}
+
 	class Game {
 		/**
 		 * @param {object} storage  save slots: {read(slot): string|null, write(slot, text)}
@@ -688,16 +700,12 @@
 
 		*restoreGame() {
 			const slot = yield* this.askSlot();
-			const text = slot === null ? null : this.storage.read(slot);
-			if (!text) {
+			const saved = slot === null ? null : decodeSave(this.storage.read(slot));
+			if (saved === null) {
 				return this.reportSave(false);
 			}
-			const { version, visited, state } = JSON.parse(text);
-			if (version !== SAVE_VERSION) {
-				return this.reportSave(false);
-			}
-			Object.assign(this, state);
-			this.visited = new Set(visited);
+			Object.assign(this, saved.state);
+			this.visited = new Set(saved.visited);
 			return this.reportSave(true);
 		}
 

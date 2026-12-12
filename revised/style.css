@@ -144,12 +144,14 @@ canvas.still {
 	cursor: pointer;
 }
 
-#more:focus {
+#more:focus-visible {
 	outline: none;
+	background: var(--ink);
+	color: #000;
 }
 
 #more.typing {
-	opacity: 0;
+	opacity: 0.4;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -202,7 +204,7 @@ canvas.still {
 	color: #000;
 }
 
-@media (max-width: 44rem) {
+@media (max-width: 44rem), (max-height: 36rem) and (orientation: landscape) {
 	body {
 		font-size: 16px;
 	}
@@ -226,6 +228,22 @@ canvas.still {
 
 	#options button {
 		padding-block: 0.4rem;
+	}
+}
+
+/* Too low for both: the story and the commands go beside the picture. */
+@media (max-height: 36rem) and (orientation: landscape) {
+	main {
+		grid-template: minmax(0, 1fr) / round(down, 55%, 2px) minmax(0, 1fr);
+		gap: 1rem;
+	}
+
+	#monitor {
+		width: min(100%, (100dvh - 52px) * 280 / 192);
+	}
+
+	#panel {
+		padding: 0;
 	}
 }
 

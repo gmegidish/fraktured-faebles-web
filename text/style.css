@@ -36,6 +36,10 @@ canvas {
 	background: #000;
 }
 
+canvas[hidden] {
+	display: none;
+}
+
 canvas.room {
 	aspect-ratio: 280 / 160;
 	object-fit: cover;
@@ -43,6 +47,7 @@ canvas.room {
 }
 
 #transcript {
+	grid-row: 2; /* also when there is no picture */
 	overflow-y: auto;
 	white-space: pre-wrap;
 	overflow-wrap: anywhere;
@@ -58,6 +63,7 @@ canvas.room {
 }
 
 #prompt {
+	grid-row: 3;
 	display: flex;
 	gap: 0.75ch;
 	color: var(--echo);
@@ -81,6 +87,7 @@ canvas.room {
 }
 
 footer {
+	grid-row: 4;
 	display: flex;
 	flex-wrap: wrap;
 	align-items: baseline;

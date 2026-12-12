@@ -16,6 +16,7 @@
 	const context = canvas.getContext('2d');
 	const image = context.createImageData(Graphics.WIDTH, Graphics.HEIGHT);
 	const transcript = document.getElementById('transcript');
+	const exits = document.getElementById('exits');
 	const form = document.getElementById('prompt');
 	const input = document.getElementById('command');
 	const colorButton = document.getElementById('color');
@@ -29,6 +30,7 @@
 	let audio = null;
 	const history = [];
 	let historyPosition = 0;
+	let draft = ''; // what was typed before looking through the history
 
 	const isOn = (button) => button.getAttribute('aria-pressed') === 'true';
 
@@ -79,6 +81,7 @@
 			write([title, `EXITS: ${exitNames}`, things.length > 0 ? `OBJECTS: ${things.join(' ')}` : ''].join('\n'));
 		}
 		canvas.setAttribute('aria-label', [title, ...things].join(' '));
+		exits.textContent = game.textMode ? '' : `Exits: ${exitNames}`; // sighted players see them in the picture
 		paint();
 		if (picture !== shownPicture) {
 			shownPicture = picture;
@@ -236,8 +239,11 @@
 			return;
 		}
 		event.preventDefault();
+		if (historyPosition === history.length) {
+			draft = input.value;
+		}
 		historyPosition = Math.min(Math.max(historyPosition + step, 0), history.length);
-		input.value = history[historyPosition] ?? '';
+		input.value = history[historyPosition] ?? draft;
 	});
 
 	canvas.addEventListener('click', () => {

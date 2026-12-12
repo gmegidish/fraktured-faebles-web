@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import '../web/graphics.js';
-import '../snatcher/transitions.js';
+import '../text/graphics.js';
+import '../revised/transitions.js';
 import { binaryFiles, readSide, withoutDisks } from '../tools/disk.mjs';
 import { Cpu } from './cpu6502.mjs';
 
@@ -70,8 +70,10 @@ test('the sweep replaces the whole screen, odd rows first', () => {
 	const row = (screen, index) => screen.subarray(index * Graphics.COLUMNS, (index + 1) * Graphics.COLUMNS);
 	for (let step = 0; step < steps; step++) {
 		if (step === steps / 2) {
-			assert.deepEqual(row(shown, 1), row(next, 1));
-			assert.deepEqual(row(shown, 0), row(before, 0));
+			for (let even = 0; even < Graphics.HEIGHT; even += 2) {
+				assert.deepEqual(row(shown, even), row(before, even));
+				assert.deepEqual(row(shown, even + 1), row(next, even + 1));
+			}
 		}
 		copy(step, shown, next);
 	}

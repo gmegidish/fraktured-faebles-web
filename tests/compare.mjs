@@ -1,7 +1,7 @@
 // Plays the same commands on the original binary and on the rewrite, and checks that text,
 // status panel and the complete world state stay identical after every turn.
 import assert from 'node:assert/strict';
-import '../web/graphics.js';
+import '../text/graphics.js';
 import { Original } from './original.mjs';
 import { newGame } from './game.mjs';
 import { MAGIC } from './walkthrough.mjs';

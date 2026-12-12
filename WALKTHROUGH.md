@@ -1,6 +1,6 @@
 # Walkthrough
 
-**Spoilers.** A 120-move winning route, worked out from the puzzle rules in `web/rules.js`. It also wins on the
+**Spoilers.** A 120-move winning route, worked out from the puzzle rules in `text/rules.js`. It also wins on the
 original 1985 program.
 
 ## Route
